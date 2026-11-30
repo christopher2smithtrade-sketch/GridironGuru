@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "logged_at": "2026-11-30T00:49:55",
+ "logged_at": "2026-11-30T01:24:45",
  "predictions": [
   {
    "name": "Carson Beck",
@@ -585,12 +585,12 @@
    "team": "CAR",
    "opp": "TB",
    "grade": "B+",
-   "composite": 6.13,
-   "proj_yards": 249,
+   "composite": 6.1,
+   "proj_yards": 248,
    "td_pct": 78,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 242,
+   "proj_pass_yards": 241,
    "proj_rush_yards": 7
   },
   {
@@ -599,7 +599,7 @@
    "team": "CAR",
    "opp": "TB",
    "grade": "D",
-   "composite": 2.93
+   "composite": 2.9
   },
   {
    "name": "Chuba Hubbard",
@@ -643,7 +643,7 @@
    "team": "CAR",
    "opp": "TB",
    "grade": "B",
-   "composite": 4.62,
+   "composite": 4.61,
    "proj_yards": 23,
    "td_pct": 11,
    "stat": "Rec Yds",
@@ -655,7 +655,7 @@
    "team": "CAR",
    "opp": "TB",
    "grade": "B",
-   "composite": 4.99,
+   "composite": 4.98,
    "proj_yards": 32,
    "td_pct": 35,
    "stat": "Rec Yds",
@@ -667,7 +667,7 @@
    "team": "CAR",
    "opp": "TB",
    "grade": "A",
-   "composite": 6.9,
+   "composite": 6.88,
    "proj_yards": 57,
    "td_pct": 31,
    "stat": "Rec Yds",
@@ -679,8 +679,8 @@
    "team": "CAR",
    "opp": "TB",
    "grade": "B",
-   "composite": 5.24,
-   "proj_yards": 41,
+   "composite": 5.22,
+   "proj_yards": 40,
    "td_pct": 22,
    "stat": "Rec Yds",
    "estimated": false
@@ -691,7 +691,7 @@
    "team": "CAR",
    "opp": "TB",
    "grade": "D",
-   "composite": 2.7,
+   "composite": 2.68,
    "proj_yards": 22,
    "td_pct": 11,
    "stat": "Rec Yds",
@@ -703,7 +703,7 @@
    "team": "CAR",
    "opp": "TB",
    "grade": "D",
-   "composite": 2.36,
+   "composite": 2.34,
    "proj_yards": 18,
    "td_pct": 3,
    "stat": "Rec Yds",
@@ -4018,7 +4018,7 @@
    "team": "TB",
    "opp": "CAR",
    "grade": "B",
-   "composite": 5.2,
+   "composite": 5.18,
    "proj_yards": 206,
    "td_pct": 82,
    "stat": "Total Yds",
@@ -4032,7 +4032,7 @@
    "team": "TB",
    "opp": "CAR",
    "grade": "B",
-   "composite": 5.2
+   "composite": 5.18
   },
   {
    "name": "Bucky Irving",
@@ -4040,8 +4040,8 @@
    "team": "TB",
    "opp": "CAR",
    "grade": "A+",
-   "composite": 7.61,
-   "proj_yards": 71,
+   "composite": 7.62,
+   "proj_yards": 72,
    "td_pct": 43,
    "stat": "Rush Yds",
    "estimated": false
@@ -4052,7 +4052,7 @@
    "team": "TB",
    "opp": "CAR",
    "grade": "C",
-   "composite": 4.12,
+   "composite": 4.13,
    "proj_yards": 34,
    "td_pct": 34,
    "stat": "Rush Yds",
@@ -4064,8 +4064,8 @@
    "team": "TB",
    "opp": "CAR",
    "grade": "D",
-   "composite": 3.1,
-   "proj_yards": 22,
+   "composite": 3.11,
+   "proj_yards": 23,
    "td_pct": 31,
    "stat": "Rush Yds",
    "estimated": false
@@ -4864,7 +4864,7 @@
    "favorite": "TB",
    "strength": "slight lean",
    "margin": 0.6,
-   "model_margin": -0.0,
+   "model_margin": 0.01,
    "vegas_margin": 1.0,
    "spread": -3.0
   }
