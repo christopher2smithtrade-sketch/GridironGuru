@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "logged_at": "2026-11-29T22:42:34",
+ "logged_at": "2026-11-30T00:16:14",
  "predictions": [
   {
    "name": "Carson Beck",
@@ -74,6 +74,28 @@
    "composite": 2.41,
    "proj_yards": 20,
    "td_pct": 4,
+   "stat": "Rush Yds",
+   "estimated": false
+  },
+  {
+   "name": "Jeremiyah Love",
+   "position": "RB",
+   "team": "ARI",
+   "opp": "WSH",
+   "grade": "B+",
+   "composite": 6.11,
+   "late": true
+  },
+  {
+   "name": "James Conner",
+   "position": "RB",
+   "team": "ARI",
+   "opp": "WSH",
+   "grade": "C",
+   "composite": 3.88,
+   "late": true,
+   "proj_yards": 40,
+   "td_pct": 40,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -985,12 +1007,12 @@
    "team": "CLE",
    "opp": "LV",
    "grade": "B+",
-   "composite": 5.95,
-   "proj_yards": 239,
+   "composite": 5.97,
+   "proj_yards": 240,
    "td_pct": 81,
    "stat": "Total Yds",
    "estimated": true,
-   "proj_pass_yards": 214,
+   "proj_pass_yards": 215,
    "proj_rush_yards": 25
   },
   {
@@ -999,7 +1021,7 @@
    "team": "CLE",
    "opp": "LV",
    "grade": "B",
-   "composite": 5.4
+   "composite": 5.42
   },
   {
    "name": "Quinshon Judkins",
@@ -1019,9 +1041,9 @@
    "team": "CLE",
    "opp": "LV",
    "grade": "D",
-   "composite": 3.38,
+   "composite": 3.39,
    "proj_yards": 21,
-   "td_pct": 14,
+   "td_pct": 15,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -1031,9 +1053,9 @@
    "team": "CLE",
    "opp": "LV",
    "grade": "D",
-   "composite": 3.02,
+   "composite": 3.03,
    "proj_yards": 30,
-   "td_pct": 18,
+   "td_pct": 19,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -1044,7 +1066,7 @@
    "opp": "LV",
    "grade": "A",
    "composite": 7.14,
-   "proj_yards": 47,
+   "proj_yards": 48,
    "td_pct": 32,
    "stat": "Rec Yds",
    "estimated": false
@@ -1055,7 +1077,7 @@
    "team": "CLE",
    "opp": "LV",
    "grade": "D",
-   "composite": 2.48,
+   "composite": 2.49,
    "proj_yards": 9,
    "td_pct": 3,
    "stat": "Rec Yds",
@@ -1066,12 +1088,8 @@
    "position": "WR",
    "team": "CLE",
    "opp": "LV",
-   "grade": "B",
-   "composite": 5.35,
-   "proj_yards": 55,
-   "td_pct": 21,
-   "stat": "Rec Yds",
-   "estimated": true
+   "grade": "OUT",
+   "composite": 0
   },
   {
    "name": "KC Concepcion",
@@ -1091,7 +1109,7 @@
    "team": "CLE",
    "opp": "LV",
    "grade": "B",
-   "composite": 5.39,
+   "composite": 5.4,
    "proj_yards": 34,
    "td_pct": 15,
    "stat": "Rec Yds",
@@ -1103,9 +1121,21 @@
    "team": "CLE",
    "opp": "LV",
    "grade": "D",
-   "composite": 2.5,
+   "composite": 2.51,
    "proj_yards": 15,
    "td_pct": 3,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
+   "name": "Tylan Wallace",
+   "position": "WR",
+   "team": "CLE",
+   "opp": "LV",
+   "grade": "D",
+   "composite": 2.58,
+   "proj_yards": 15,
+   "td_pct": 7,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2478,12 +2508,25 @@
    "estimated": false
   },
   {
+   "name": "KeAndre Lambert-Smith",
+   "position": "WR",
+   "team": "LAC",
+   "opp": "NE",
+   "grade": "D",
+   "composite": 3.21,
+   "late": true,
+   "proj_yards": 25,
+   "td_pct": 11,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
    "name": "Fernando Mendoza",
    "position": "QB",
    "team": "LV",
    "opp": "CLE",
    "grade": "C",
-   "composite": 3.76,
+   "composite": 3.74,
    "proj_yards": 206,
    "td_pct": 74,
    "stat": "Total Yds",
@@ -2497,7 +2540,7 @@
    "team": "LV",
    "opp": "CLE",
    "grade": "D",
-   "composite": 2.71
+   "composite": 2.69
   },
   {
    "name": "Ashton Jeanty",
@@ -2505,7 +2548,7 @@
    "team": "LV",
    "opp": "CLE",
    "grade": "A",
-   "composite": 6.53,
+   "composite": 6.52,
    "proj_yards": 41,
    "td_pct": 41,
    "stat": "Rush Yds",
@@ -2529,7 +2572,7 @@
    "team": "LV",
    "opp": "CLE",
    "grade": "D",
-   "composite": 1.66,
+   "composite": 1.65,
    "proj_yards": 9,
    "td_pct": 4,
    "stat": "Rush Yds",
@@ -2540,12 +2583,8 @@
    "position": "TE",
    "team": "LV",
    "opp": "CLE",
-   "grade": "A+",
-   "composite": 7.76,
-   "proj_yards": 59,
-   "td_pct": 34,
-   "stat": "Rec Yds",
-   "estimated": false
+   "grade": "OUT",
+   "composite": 0
   },
   {
    "name": "Michael Mayer",
@@ -2553,9 +2592,21 @@
    "team": "LV",
    "opp": "CLE",
    "grade": "B",
-   "composite": 5.12,
+   "composite": 5.11,
    "proj_yards": 30,
    "td_pct": 10,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
+   "name": "Ian Thomas",
+   "position": "TE",
+   "team": "LV",
+   "opp": "CLE",
+   "grade": "D",
+   "composite": 2.63,
+   "proj_yards": 15,
+   "td_pct": 2,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2565,7 +2616,7 @@
    "team": "LV",
    "opp": "CLE",
    "grade": "B",
-   "composite": 5.44,
+   "composite": 5.43,
    "proj_yards": 42,
    "td_pct": 21,
    "stat": "Rec Yds",
@@ -2589,7 +2640,7 @@
    "team": "LV",
    "opp": "CLE",
    "grade": "D",
-   "composite": 3.46,
+   "composite": 3.45,
    "proj_yards": 25,
    "td_pct": 6,
    "stat": "Rec Yds",
@@ -2601,7 +2652,7 @@
    "team": "LV",
    "opp": "CLE",
    "grade": "D",
-   "composite": 1.42,
+   "composite": 1.41,
    "proj_yards": 16,
    "td_pct": 2,
    "stat": "Rec Yds",
@@ -4759,10 +4810,10 @@
    "away": "LV",
    "favorite": "CLE",
    "strength": "strong lean",
-   "margin": 1.55,
-   "model_margin": 0.87,
-   "vegas_margin": 2.0,
-   "spread": -6.0
+   "margin": 1.78,
+   "model_margin": 1.2,
+   "vegas_margin": 2.17,
+   "spread": -6.5
   },
   {
    "game_id": "401873079",
