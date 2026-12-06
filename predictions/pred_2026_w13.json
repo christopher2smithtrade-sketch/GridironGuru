@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "logged_at": "2026-12-06T20:58:09",
+ "logged_at": "2026-12-06T22:05:44",
  "predictions": [
   {
    "name": "Carson Beck",
@@ -170,15 +170,6 @@
    "opp": "DET",
    "grade": "B",
    "composite": 4.73
-  },
-  {
-   "name": "Jack Strand",
-   "position": "QB",
-   "team": "ATL",
-   "opp": "DET",
-   "grade": "OUT",
-   "composite": 0,
-   "late": true
   },
   {
    "name": "Bijan Robinson",
@@ -1522,12 +1513,12 @@
    "team": "HOU",
    "opp": "PIT",
    "grade": "A",
-   "composite": 6.83,
-   "proj_yards": 271,
+   "composite": 6.77,
+   "proj_yards": 270,
    "td_pct": 75,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 254,
+   "proj_pass_yards": 253,
    "proj_rush_yards": 17
   },
   {
@@ -1536,7 +1527,7 @@
    "team": "HOU",
    "opp": "PIT",
    "grade": "B",
-   "composite": 4.73
+   "composite": 4.67
   },
   {
    "name": "David Montgomery",
@@ -3046,7 +3037,7 @@
    "team": "PIT",
    "opp": "HOU",
    "grade": "D",
-   "composite": 3.06,
+   "composite": 2.95,
    "proj_yards": 103,
    "td_pct": 53,
    "stat": "Total Yds",
@@ -3060,7 +3051,7 @@
    "team": "PIT",
    "opp": "HOU",
    "grade": "B",
-   "composite": 4.91
+   "composite": 4.8
   },
   {
    "name": "Jaylen Warren",
@@ -3715,15 +3706,6 @@
    "composite": 5.92
   },
   {
-   "name": "Athan Kaliakmanis",
-   "position": "QB",
-   "team": "WSH",
-   "opp": "TEN",
-   "grade": "OUT",
-   "composite": 0,
-   "late": true
-  },
-  {
    "name": "Jacory Croskey-Merritt",
    "position": "RB",
    "team": "WSH",
@@ -3838,6 +3820,78 @@
    "td_pct": 10,
    "stat": "Rec Yds",
    "estimated": false
+  },
+  {
+   "name": "DEN Defense",
+   "position": "DEF",
+   "team": "DEN",
+   "opp": "MIA",
+   "grade": "A+",
+   "composite": 9.2,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "MIA Defense",
+   "position": "DEF",
+   "team": "MIA",
+   "opp": "DEN",
+   "grade": "B",
+   "composite": 4.9,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "ARI Defense",
+   "position": "DEF",
+   "team": "ARI",
+   "opp": "PHI",
+   "grade": "B",
+   "composite": 4.9,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "PHI Defense",
+   "position": "DEF",
+   "team": "PHI",
+   "opp": "ARI",
+   "grade": "A+",
+   "composite": 8.0,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "MIN Defense",
+   "position": "DEF",
+   "team": "MIN",
+   "opp": "CAR",
+   "grade": "A+",
+   "composite": 8.6,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "CAR Defense",
+   "position": "DEF",
+   "team": "CAR",
+   "opp": "MIN",
+   "grade": "A",
+   "composite": 7.4,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "NE Defense",
+   "position": "DEF",
+   "team": "NE",
+   "opp": "BUF",
+   "grade": "C",
+   "composite": 3.6,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "BUF Defense",
+   "position": "DEF",
+   "team": "BUF",
+   "opp": "NE",
+   "grade": "D",
+   "composite": 2.7,
+   "proj_pts_allowed": 22.0
   },
   {
    "name": "ATL Defense",
@@ -3966,78 +4020,6 @@
    "proj_pts_allowed": 22.0
   },
   {
-   "name": "DEN Defense",
-   "position": "DEF",
-   "team": "DEN",
-   "opp": "MIA",
-   "grade": "A+",
-   "composite": 9.2,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "MIA Defense",
-   "position": "DEF",
-   "team": "MIA",
-   "opp": "DEN",
-   "grade": "B",
-   "composite": 4.9,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "ARI Defense",
-   "position": "DEF",
-   "team": "ARI",
-   "opp": "PHI",
-   "grade": "B",
-   "composite": 4.9,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "PHI Defense",
-   "position": "DEF",
-   "team": "PHI",
-   "opp": "ARI",
-   "grade": "A+",
-   "composite": 8.0,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "MIN Defense",
-   "position": "DEF",
-   "team": "MIN",
-   "opp": "CAR",
-   "grade": "A+",
-   "composite": 8.6,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "CAR Defense",
-   "position": "DEF",
-   "team": "CAR",
-   "opp": "MIN",
-   "grade": "A",
-   "composite": 7.4,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "NE Defense",
-   "position": "DEF",
-   "team": "NE",
-   "opp": "BUF",
-   "grade": "C",
-   "composite": 3.6,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "BUF Defense",
-   "position": "DEF",
-   "team": "BUF",
-   "opp": "NE",
-   "grade": "D",
-   "composite": 2.7,
-   "proj_pts_allowed": 22.0
-  },
-  {
    "name": "PIT Defense",
    "position": "DEF",
    "team": "PIT",
@@ -4093,6 +4075,50 @@
   }
  ],
  "leans": [
+  {
+   "game_id": "401873103",
+   "home": "DEN",
+   "away": "MIA",
+   "favorite": "DEN",
+   "strength": "strong lean",
+   "margin": 4.0,
+   "model_margin": 1.76,
+   "vegas_margin": 5.5,
+   "spread": -16.5
+  },
+  {
+   "game_id": "401873104",
+   "home": "ARI",
+   "away": "PHI",
+   "favorite": "PHI",
+   "strength": "clear lean",
+   "margin": -1.36,
+   "model_margin": -1.65,
+   "vegas_margin": -1.17,
+   "spread": 3.5
+  },
+  {
+   "game_id": "401873106",
+   "home": "MIN",
+   "away": "CAR",
+   "favorite": "MIN",
+   "strength": "strong lean",
+   "margin": 1.54,
+   "model_margin": 0.59,
+   "vegas_margin": 2.17,
+   "spread": -6.5
+  },
+  {
+   "game_id": "401873105",
+   "home": "NE",
+   "away": "BUF",
+   "favorite": "BUF",
+   "strength": "strong lean",
+   "margin": -2.05,
+   "model_margin": -0.88,
+   "vegas_margin": -2.83,
+   "spread": 8.5
+  },
   {
    "game_id": "401873098",
    "home": "ATL",
@@ -4171,57 +4197,13 @@
    "spread": -6.0
   },
   {
-   "game_id": "401873103",
-   "home": "DEN",
-   "away": "MIA",
-   "favorite": "DEN",
-   "strength": "strong lean",
-   "margin": 4.0,
-   "model_margin": 1.76,
-   "vegas_margin": 5.5,
-   "spread": -16.5
-  },
-  {
-   "game_id": "401873104",
-   "home": "ARI",
-   "away": "PHI",
-   "favorite": "PHI",
-   "strength": "clear lean",
-   "margin": -1.36,
-   "model_margin": -1.65,
-   "vegas_margin": -1.17,
-   "spread": 3.5
-  },
-  {
-   "game_id": "401873106",
-   "home": "MIN",
-   "away": "CAR",
-   "favorite": "MIN",
-   "strength": "strong lean",
-   "margin": 1.54,
-   "model_margin": 0.59,
-   "vegas_margin": 2.17,
-   "spread": -6.5
-  },
-  {
-   "game_id": "401873105",
-   "home": "NE",
-   "away": "BUF",
-   "favorite": "BUF",
-   "strength": "strong lean",
-   "margin": -2.05,
-   "model_margin": -0.88,
-   "vegas_margin": -2.83,
-   "spread": 8.5
-  },
-  {
    "game_id": "401873107",
    "home": "PIT",
    "away": "HOU",
    "favorite": "HOU",
    "strength": "clear lean",
-   "margin": -0.88,
-   "model_margin": -0.95,
+   "margin": -0.89,
+   "model_margin": -0.97,
    "vegas_margin": -0.83,
    "spread": 2.5
   },
