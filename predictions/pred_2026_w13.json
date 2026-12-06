@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "logged_at": "2026-12-06T19:16:52",
+ "logged_at": "2026-12-06T20:32:23",
  "predictions": [
   {
    "name": "Carson Beck",
@@ -408,12 +408,8 @@
    "position": "WR",
    "team": "BUF",
    "opp": "NE",
-   "grade": "B",
-   "composite": 4.85,
-   "proj_yards": 35,
-   "td_pct": 28,
-   "stat": "Rec Yds",
-   "estimated": false
+   "grade": "OUT",
+   "composite": 0
   },
   {
    "name": "Tyrell Shavers",
@@ -424,6 +420,18 @@
    "composite": 3.01,
    "proj_yards": 17,
    "td_pct": 7,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
+   "name": "Greg Dortch",
+   "position": "WR",
+   "team": "BUF",
+   "opp": "NE",
+   "grade": "D",
+   "composite": 2.59,
+   "proj_yards": 16,
+   "td_pct": 24,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1158,7 +1166,7 @@
    "team": "DEN",
    "opp": "MIA",
    "grade": "C",
-   "composite": 3.65,
+   "composite": 4.05,
    "proj_yards": 26,
    "td_pct": 48,
    "stat": "Rush Yds",
@@ -2440,8 +2448,8 @@
    "position": "WR",
    "team": "MIN",
    "opp": "CAR",
-   "grade": "B",
-   "composite": 5.4,
+   "grade": "B+",
+   "composite": 5.8,
    "proj_yards": 40,
    "td_pct": 29,
    "stat": "Rec Yds",
@@ -2464,12 +2472,8 @@
    "position": "WR",
    "team": "MIN",
    "opp": "CAR",
-   "grade": "D",
-   "composite": 1.81,
-   "proj_yards": 15,
-   "td_pct": 3,
-   "stat": "Rec Yds",
-   "estimated": false
+   "grade": "OUT",
+   "composite": 0
   },
   {
    "name": "Jeshaun Jones",
@@ -2480,6 +2484,18 @@
    "composite": 1.82,
    "proj_yards": 41,
    "td_pct": 3,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
+   "name": "Cody White",
+   "position": "WR",
+   "team": "MIN",
+   "opp": "CAR",
+   "grade": "D",
+   "composite": 2.83,
+   "proj_yards": 23,
+   "td_pct": 10,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2571,7 +2587,7 @@
    "team": "NE",
    "opp": "BUF",
    "grade": "B",
-   "composite": 4.55,
+   "composite": 4.95,
    "proj_yards": 37,
    "td_pct": 23,
    "stat": "Rec Yds",
@@ -2981,8 +2997,8 @@
    "position": "WR",
    "team": "PHI",
    "opp": "ARI",
-   "grade": "A",
-   "composite": 7.39,
+   "grade": "A+",
+   "composite": 7.79,
    "proj_yards": 68,
    "td_pct": 29,
    "stat": "Rec Yds",
@@ -3699,6 +3715,15 @@
    "composite": 5.92
   },
   {
+   "name": "Athan Kaliakmanis",
+   "position": "QB",
+   "team": "WSH",
+   "opp": "TEN",
+   "grade": "OUT",
+   "composite": 0,
+   "late": true
+  },
+  {
    "name": "Jacory Croskey-Merritt",
    "position": "RB",
    "team": "WSH",
@@ -4151,8 +4176,8 @@
    "away": "MIA",
    "favorite": "DEN",
    "strength": "strong lean",
-   "margin": 3.99,
-   "model_margin": 1.74,
+   "margin": 4.0,
+   "model_margin": 1.76,
    "vegas_margin": 5.5,
    "spread": -16.5
   },
@@ -4162,8 +4187,8 @@
    "away": "PHI",
    "favorite": "PHI",
    "strength": "clear lean",
-   "margin": -1.33,
-   "model_margin": -1.59,
+   "margin": -1.36,
+   "model_margin": -1.65,
    "vegas_margin": -1.17,
    "spread": 3.5
   },
@@ -4173,8 +4198,8 @@
    "away": "CAR",
    "favorite": "MIN",
    "strength": "strong lean",
-   "margin": 1.51,
-   "model_margin": 0.52,
+   "margin": 1.54,
+   "model_margin": 0.59,
    "vegas_margin": 2.17,
    "spread": -6.5
   },
@@ -4184,8 +4209,8 @@
    "away": "BUF",
    "favorite": "BUF",
    "strength": "strong lean",
-   "margin": -2.07,
-   "model_margin": -0.92,
+   "margin": -2.05,
+   "model_margin": -0.88,
    "vegas_margin": -2.83,
    "spread": 8.5
   },
