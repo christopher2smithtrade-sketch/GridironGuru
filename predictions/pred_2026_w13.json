@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "logged_at": "2026-12-07T00:12:42",
+ "logged_at": "2026-12-07T00:40:38",
  "predictions": [
   {
    "name": "Carson Beck",
@@ -1512,8 +1512,8 @@
    "position": "QB",
    "team": "HOU",
    "opp": "PIT",
-   "grade": "A",
-   "composite": 6.77,
+   "grade": "B+",
+   "composite": 6.27,
    "proj_yards": 270,
    "td_pct": 75,
    "stat": "Total Yds",
@@ -1526,8 +1526,8 @@
    "position": "QB",
    "team": "HOU",
    "opp": "PIT",
-   "grade": "B",
-   "composite": 4.67
+   "grade": "C",
+   "composite": 4.17
   },
   {
    "name": "David Montgomery",
@@ -1570,8 +1570,8 @@
    "position": "TE",
    "team": "HOU",
    "opp": "PIT",
-   "grade": "B+",
-   "composite": 5.96,
+   "grade": "B",
+   "composite": 5.46,
    "proj_yards": 36,
    "td_pct": 16,
    "stat": "Rec Yds",
@@ -1583,7 +1583,7 @@
    "team": "HOU",
    "opp": "PIT",
    "grade": "D",
-   "composite": 3.08,
+   "composite": 2.58,
    "proj_yards": 14,
    "td_pct": 3,
    "stat": "Rec Yds",
@@ -1594,8 +1594,8 @@
    "position": "WR",
    "team": "HOU",
    "opp": "PIT",
-   "grade": "A",
-   "composite": 6.81,
+   "grade": "B+",
+   "composite": 6.31,
    "proj_yards": 60,
    "td_pct": 32,
    "stat": "Rec Yds",
@@ -1606,8 +1606,8 @@
    "position": "WR",
    "team": "HOU",
    "opp": "PIT",
-   "grade": "B",
-   "composite": 4.69,
+   "grade": "C",
+   "composite": 4.19,
    "proj_yards": 32,
    "td_pct": 16,
    "stat": "Rec Yds",
@@ -1618,8 +1618,8 @@
    "position": "WR",
    "team": "HOU",
    "opp": "PIT",
-   "grade": "B",
-   "composite": 4.52,
+   "grade": "C",
+   "composite": 4.02,
    "proj_yards": 33,
    "td_pct": 21,
    "stat": "Rec Yds",
@@ -1639,7 +1639,7 @@
    "team": "HOU",
    "opp": "PIT",
    "grade": "C",
-   "composite": 4.48
+   "composite": 3.98
   },
   {
    "name": "Trevor Lawrence",
@@ -3037,7 +3037,7 @@
    "team": "PIT",
    "opp": "HOU",
    "grade": "D",
-   "composite": 2.95,
+   "composite": 2.45,
    "proj_yards": 103,
    "td_pct": 53,
    "stat": "Total Yds",
@@ -3050,8 +3050,8 @@
    "position": "QB",
    "team": "PIT",
    "opp": "HOU",
-   "grade": "B",
-   "composite": 4.8
+   "grade": "C",
+   "composite": 4.3
   },
   {
    "name": "Jaylen Warren",
@@ -3094,8 +3094,8 @@
    "position": "TE",
    "team": "PIT",
    "opp": "HOU",
-   "grade": "B",
-   "composite": 4.5,
+   "grade": "C",
+   "composite": 4.0,
    "proj_yards": 25,
    "td_pct": 16,
    "stat": "Rec Yds",
@@ -3107,7 +3107,7 @@
    "team": "PIT",
    "opp": "HOU",
    "grade": "C",
-   "composite": 4.34,
+   "composite": 3.84,
    "proj_yards": 24,
    "td_pct": 8,
    "stat": "Rec Yds",
@@ -3119,7 +3119,7 @@
    "team": "PIT",
    "opp": "HOU",
    "grade": "B+",
-   "composite": 6.07,
+   "composite": 5.56,
    "proj_yards": 40,
    "td_pct": 29,
    "stat": "Rec Yds",
@@ -3131,7 +3131,7 @@
    "team": "PIT",
    "opp": "HOU",
    "grade": "B",
-   "composite": 4.87,
+   "composite": 4.76,
    "proj_yards": 31,
    "td_pct": 25,
    "stat": "Rec Yds",
@@ -3143,8 +3143,8 @@
    "team": "PIT",
    "opp": "HOU",
    "grade": "B",
-   "composite": 5.15,
-   "proj_yards": 24,
+   "composite": 4.64,
+   "proj_yards": 23,
    "td_pct": 16,
    "stat": "Rec Yds",
    "estimated": true
@@ -3154,8 +3154,8 @@
    "position": "WR",
    "team": "PIT",
    "opp": "HOU",
-   "grade": "C",
-   "composite": 3.8,
+   "grade": "D",
+   "composite": 3.29,
    "proj_yards": 30,
    "td_pct": 12,
    "stat": "Rec Yds",
@@ -3822,60 +3822,6 @@
    "estimated": false
   },
   {
-   "name": "ARI Defense",
-   "position": "DEF",
-   "team": "ARI",
-   "opp": "PHI",
-   "grade": "B",
-   "composite": 4.9,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "PHI Defense",
-   "position": "DEF",
-   "team": "PHI",
-   "opp": "ARI",
-   "grade": "A+",
-   "composite": 8.0,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "MIN Defense",
-   "position": "DEF",
-   "team": "MIN",
-   "opp": "CAR",
-   "grade": "A+",
-   "composite": 8.6,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "CAR Defense",
-   "position": "DEF",
-   "team": "CAR",
-   "opp": "MIN",
-   "grade": "A",
-   "composite": 7.4,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "NE Defense",
-   "position": "DEF",
-   "team": "NE",
-   "opp": "BUF",
-   "grade": "C",
-   "composite": 3.6,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "BUF Defense",
-   "position": "DEF",
-   "team": "BUF",
-   "opp": "NE",
-   "grade": "D",
-   "composite": 2.7,
-   "proj_pts_allowed": 22.0
-  },
-  {
    "name": "ATL Defense",
    "position": "DEF",
    "team": "ATL",
@@ -4020,12 +3966,66 @@
    "proj_pts_allowed": 22.0
   },
   {
+   "name": "ARI Defense",
+   "position": "DEF",
+   "team": "ARI",
+   "opp": "PHI",
+   "grade": "B",
+   "composite": 4.9,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "PHI Defense",
+   "position": "DEF",
+   "team": "PHI",
+   "opp": "ARI",
+   "grade": "A+",
+   "composite": 8.0,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "MIN Defense",
+   "position": "DEF",
+   "team": "MIN",
+   "opp": "CAR",
+   "grade": "A+",
+   "composite": 8.6,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "CAR Defense",
+   "position": "DEF",
+   "team": "CAR",
+   "opp": "MIN",
+   "grade": "A",
+   "composite": 7.4,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "NE Defense",
+   "position": "DEF",
+   "team": "NE",
+   "opp": "BUF",
+   "grade": "C",
+   "composite": 3.6,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "BUF Defense",
+   "position": "DEF",
+   "team": "BUF",
+   "opp": "NE",
+   "grade": "D",
+   "composite": 2.7,
+   "proj_pts_allowed": 22.0
+  },
+  {
    "name": "PIT Defense",
    "position": "DEF",
    "team": "PIT",
    "opp": "HOU",
-   "grade": "B+",
-   "composite": 6.1,
+   "grade": "A",
+   "composite": 7.1,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4034,7 +4034,7 @@
    "team": "HOU",
    "opp": "PIT",
    "grade": "A+",
-   "composite": 8.0,
+   "composite": 8.9,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4061,7 +4061,7 @@
    "team": "SEA",
    "opp": "DAL",
    "grade": "B",
-   "composite": 4.6,
+   "composite": 4.5,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4075,39 +4075,6 @@
   }
  ],
  "leans": [
-  {
-   "game_id": "401873104",
-   "home": "ARI",
-   "away": "PHI",
-   "favorite": "PHI",
-   "strength": "clear lean",
-   "margin": -1.36,
-   "model_margin": -1.65,
-   "vegas_margin": -1.17,
-   "spread": 3.5
-  },
-  {
-   "game_id": "401873106",
-   "home": "MIN",
-   "away": "CAR",
-   "favorite": "MIN",
-   "strength": "strong lean",
-   "margin": 1.54,
-   "model_margin": 0.59,
-   "vegas_margin": 2.17,
-   "spread": -6.5
-  },
-  {
-   "game_id": "401873105",
-   "home": "NE",
-   "away": "BUF",
-   "favorite": "BUF",
-   "strength": "strong lean",
-   "margin": -2.05,
-   "model_margin": -0.88,
-   "vegas_margin": -2.83,
-   "spread": 8.5
-  },
   {
    "game_id": "401873098",
    "home": "ATL",
@@ -4197,13 +4164,46 @@
    "spread": -16.5
   },
   {
+   "game_id": "401873104",
+   "home": "ARI",
+   "away": "PHI",
+   "favorite": "PHI",
+   "strength": "clear lean",
+   "margin": -1.36,
+   "model_margin": -1.65,
+   "vegas_margin": -1.17,
+   "spread": 3.5
+  },
+  {
+   "game_id": "401873106",
+   "home": "MIN",
+   "away": "CAR",
+   "favorite": "MIN",
+   "strength": "strong lean",
+   "margin": 1.54,
+   "model_margin": 0.59,
+   "vegas_margin": 2.17,
+   "spread": -6.5
+  },
+  {
+   "game_id": "401873105",
+   "home": "NE",
+   "away": "BUF",
+   "favorite": "BUF",
+   "strength": "strong lean",
+   "margin": -2.05,
+   "model_margin": -0.88,
+   "vegas_margin": -2.83,
+   "spread": 8.5
+  },
+  {
    "game_id": "401873107",
    "home": "PIT",
    "away": "HOU",
    "favorite": "HOU",
    "strength": "clear lean",
-   "margin": -0.88,
-   "model_margin": -0.94,
+   "margin": -0.87,
+   "model_margin": -0.92,
    "vegas_margin": -0.83,
    "spread": 2.5
   },
@@ -4224,8 +4224,8 @@
    "away": "DAL",
    "favorite": "SEA",
    "strength": "strong lean",
-   "margin": 2.12,
-   "model_margin": 1.81,
+   "margin": 2.11,
+   "model_margin": 1.79,
    "vegas_margin": 2.33,
    "spread": -7.0
   }
