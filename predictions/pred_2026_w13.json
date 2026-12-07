@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "logged_at": "2026-12-06T22:29:26",
+ "logged_at": "2026-12-07T00:12:42",
  "predictions": [
   {
    "name": "Carson Beck",
@@ -1571,7 +1571,7 @@
    "team": "HOU",
    "opp": "PIT",
    "grade": "B+",
-   "composite": 5.97,
+   "composite": 5.96,
    "proj_yards": 36,
    "td_pct": 16,
    "stat": "Rec Yds",
@@ -1583,7 +1583,7 @@
    "team": "HOU",
    "opp": "PIT",
    "grade": "D",
-   "composite": 3.09,
+   "composite": 3.08,
    "proj_yards": 14,
    "td_pct": 3,
    "stat": "Rec Yds",
@@ -1618,8 +1618,8 @@
    "position": "WR",
    "team": "HOU",
    "opp": "PIT",
-   "grade": "C",
-   "composite": 4.12,
+   "grade": "B",
+   "composite": 4.52,
    "proj_yards": 33,
    "td_pct": 21,
    "stat": "Rec Yds",
@@ -1639,7 +1639,7 @@
    "team": "HOU",
    "opp": "PIT",
    "grade": "C",
-   "composite": 4.08
+   "composite": 4.48
   },
   {
    "name": "Trevor Lawrence",
@@ -3094,8 +3094,8 @@
    "position": "TE",
    "team": "PIT",
    "opp": "HOU",
-   "grade": "C",
-   "composite": 4.1,
+   "grade": "B",
+   "composite": 4.5,
    "proj_yards": 25,
    "td_pct": 16,
    "stat": "Rec Yds",
@@ -3822,24 +3822,6 @@
    "estimated": false
   },
   {
-   "name": "DEN Defense",
-   "position": "DEF",
-   "team": "DEN",
-   "opp": "MIA",
-   "grade": "A+",
-   "composite": 9.2,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "MIA Defense",
-   "position": "DEF",
-   "team": "MIA",
-   "opp": "DEN",
-   "grade": "B",
-   "composite": 4.9,
-   "proj_pts_allowed": 22.0
-  },
-  {
    "name": "ARI Defense",
    "position": "DEF",
    "team": "ARI",
@@ -4020,6 +4002,24 @@
    "proj_pts_allowed": 22.0
   },
   {
+   "name": "DEN Defense",
+   "position": "DEF",
+   "team": "DEN",
+   "opp": "MIA",
+   "grade": "A+",
+   "composite": 9.2,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "MIA Defense",
+   "position": "DEF",
+   "team": "MIA",
+   "opp": "DEN",
+   "grade": "B",
+   "composite": 4.9,
+   "proj_pts_allowed": 22.0
+  },
+  {
    "name": "PIT Defense",
    "position": "DEF",
    "team": "PIT",
@@ -4075,17 +4075,6 @@
   }
  ],
  "leans": [
-  {
-   "game_id": "401873103",
-   "home": "DEN",
-   "away": "MIA",
-   "favorite": "DEN",
-   "strength": "strong lean",
-   "margin": 4.0,
-   "model_margin": 1.76,
-   "vegas_margin": 5.5,
-   "spread": -16.5
-  },
   {
    "game_id": "401873104",
    "home": "ARI",
@@ -4197,13 +4186,24 @@
    "spread": -6.0
   },
   {
+   "game_id": "401873103",
+   "home": "DEN",
+   "away": "MIA",
+   "favorite": "DEN",
+   "strength": "strong lean",
+   "margin": 4.0,
+   "model_margin": 1.76,
+   "vegas_margin": 5.5,
+   "spread": -16.5
+  },
+  {
    "game_id": "401873107",
    "home": "PIT",
    "away": "HOU",
    "favorite": "HOU",
    "strength": "clear lean",
-   "margin": -0.89,
-   "model_margin": -0.97,
+   "margin": -0.88,
+   "model_margin": -0.94,
    "vegas_margin": -0.83,
    "spread": 2.5
   },
