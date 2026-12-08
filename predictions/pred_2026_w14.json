@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "logged_at": "2026-12-08T06:33:21",
+ "logged_at": "2026-12-08T22:27:20",
  "predictions": [
   {
    "name": "Michael Penix Jr.",
@@ -17,7 +17,7 @@
    "team": "ATL",
    "opp": "CLE",
    "grade": "D",
-   "composite": 2.66,
+   "composite": 2.64,
    "proj_yards": 127,
    "td_pct": 49,
    "stat": "Total Yds",
@@ -31,7 +31,7 @@
    "team": "ATL",
    "opp": "CLE",
    "grade": "C",
-   "composite": 3.81
+   "composite": 3.79
   },
   {
    "name": "Bijan Robinson",
@@ -39,9 +39,21 @@
    "team": "ATL",
    "opp": "CLE",
    "grade": "A+",
-   "composite": 7.68,
+   "composite": 7.67,
    "proj_yards": 73,
    "td_pct": 46,
+   "stat": "Rush Yds",
+   "estimated": false
+  },
+  {
+   "name": "Khalil Herbert",
+   "position": "RB",
+   "team": "ATL",
+   "opp": "CLE",
+   "grade": "D",
+   "composite": 1.92,
+   "proj_yards": 19,
+   "td_pct": 4,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -51,23 +63,11 @@
    "team": "ATL",
    "opp": "CLE",
    "grade": "D",
-   "composite": 3.23,
-   "proj_yards": 26,
+   "composite": 3.21,
+   "proj_yards": 11,
    "td_pct": 10,
    "stat": "Rush Yds",
    "estimated": true
-  },
-  {
-   "name": "Khalil Herbert",
-   "position": "RB",
-   "team": "ATL",
-   "opp": "CLE",
-   "grade": "D",
-   "composite": 1.93,
-   "proj_yards": 19,
-   "td_pct": 4,
-   "stat": "Rush Yds",
-   "estimated": false
   },
   {
    "name": "Kyle Pitts Sr.",
@@ -75,7 +75,7 @@
    "team": "ATL",
    "opp": "CLE",
    "grade": "B+",
-   "composite": 5.93,
+   "composite": 5.92,
    "proj_yards": 29,
    "td_pct": 21,
    "stat": "Rec Yds",
@@ -87,8 +87,8 @@
    "team": "ATL",
    "opp": "CLE",
    "grade": "D",
-   "composite": 2.66,
-   "proj_yards": 7,
+   "composite": 2.64,
+   "proj_yards": 8,
    "td_pct": 2,
    "stat": "Rec Yds",
    "estimated": false
@@ -99,7 +99,7 @@
    "team": "ATL",
    "opp": "CLE",
    "grade": "A",
-   "composite": 7.26,
+   "composite": 7.25,
    "proj_yards": 61,
    "td_pct": 35,
    "stat": "Rec Yds",
@@ -110,18 +110,10 @@
    "position": "WR",
    "team": "ATL",
    "opp": "CLE",
-   "grade": "OUT",
-   "composite": 0
-  },
-  {
-   "name": "Olamide Zaccheaus",
-   "position": "WR",
-   "team": "ATL",
-   "opp": "CLE",
-   "grade": "D",
-   "composite": 2.9,
-   "proj_yards": 13,
-   "td_pct": 10,
+   "grade": "C",
+   "composite": 3.67,
+   "proj_yards": 32,
+   "td_pct": 9,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -131,8 +123,8 @@
    "team": "ATL",
    "opp": "CLE",
    "grade": "D",
-   "composite": 3.48,
-   "proj_yards": 13,
+   "composite": 3.47,
+   "proj_yards": 23,
    "td_pct": 6,
    "stat": "Rec Yds",
    "estimated": true
@@ -143,8 +135,8 @@
    "team": "ATL",
    "opp": "CLE",
    "grade": "D",
-   "composite": 1.52,
-   "proj_yards": 26,
+   "composite": 1.51,
+   "proj_yards": 27,
    "td_pct": 2,
    "stat": "Rec Yds",
    "estimated": false
@@ -380,7 +372,7 @@
    "opp": "GB",
    "grade": "B+",
    "composite": 5.74,
-   "proj_yards": 49,
+   "proj_yards": 50,
    "td_pct": 28,
    "stat": "Rec Yds",
    "estimated": false
@@ -392,7 +384,7 @@
    "opp": "GB",
    "grade": "B",
    "composite": 4.55,
-   "proj_yards": 33,
+   "proj_yards": 34,
    "td_pct": 27,
    "stat": "Rec Yds",
    "estimated": false
@@ -510,7 +502,7 @@
    "opp": "NO",
    "grade": "B+",
    "composite": 5.63,
-   "proj_yards": 48,
+   "proj_yards": 49,
    "td_pct": 27,
    "stat": "Rec Yds",
    "estimated": false
@@ -586,16 +578,16 @@
    "estimated": false
   },
   {
-   "name": "Roschon Johnson",
+   "name": "Salvon Ahmed",
    "position": "RB",
    "team": "CHI",
    "opp": "MIA",
-   "grade": "D",
-   "composite": 2.51,
-   "proj_yards": 25,
-   "td_pct": 6,
+   "grade": "C",
+   "composite": 4.22,
+   "proj_yards": 13,
+   "td_pct": 15,
    "stat": "Rush Yds",
-   "estimated": false
+   "estimated": true
   },
   {
    "name": "Colston Loveland",
@@ -626,6 +618,18 @@
    "composite": 3.97
   },
   {
+   "name": "Rome Odunze",
+   "position": "WR",
+   "team": "CHI",
+   "opp": "MIA",
+   "grade": "B+",
+   "composite": 6.02,
+   "proj_yards": 61,
+   "td_pct": 41,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
    "name": "Luther Burden III",
    "position": "WR",
    "team": "CHI",
@@ -638,25 +642,13 @@
    "estimated": false
   },
   {
-   "name": "Rome Odunze",
-   "position": "WR",
-   "team": "CHI",
-   "opp": "MIA",
-   "grade": "B+",
-   "composite": 6.02,
-   "proj_yards": 60,
-   "td_pct": 41,
-   "stat": "Rec Yds",
-   "estimated": false
-  },
-  {
    "name": "Kalif Raymond",
    "position": "WR",
    "team": "CHI",
    "opp": "MIA",
    "grade": "C",
    "composite": 3.72,
-   "proj_yards": 31,
+   "proj_yards": 32,
    "td_pct": 14,
    "stat": "Rec Yds",
    "estimated": false
@@ -679,9 +671,9 @@
    "team": "CIN",
    "opp": "KC",
    "grade": "B",
-   "composite": 5.48,
+   "composite": 5.49,
    "proj_yards": 249,
-   "td_pct": 86,
+   "td_pct": 87,
    "stat": "Total Yds",
    "estimated": false,
    "proj_pass_yards": 240,
@@ -693,7 +685,7 @@
    "team": "CIN",
    "opp": "KC",
    "grade": "C",
-   "composite": 3.63
+   "composite": 3.64
   },
   {
    "name": "Chase Brown",
@@ -701,7 +693,7 @@
    "team": "CIN",
    "opp": "KC",
    "grade": "B+",
-   "composite": 6.16,
+   "composite": 6.17,
    "proj_yards": 41,
    "td_pct": 50,
    "stat": "Rush Yds",
@@ -713,7 +705,7 @@
    "team": "CIN",
    "opp": "KC",
    "grade": "C",
-   "composite": 3.84,
+   "composite": 3.85,
    "proj_yards": 27,
    "td_pct": 24,
    "stat": "Rush Yds",
@@ -737,8 +729,8 @@
    "team": "CIN",
    "opp": "KC",
    "grade": "C",
-   "composite": 4.37,
-   "proj_yards": 29,
+   "composite": 4.38,
+   "proj_yards": 30,
    "td_pct": 14,
    "stat": "Rec Yds",
    "estimated": false
@@ -749,8 +741,8 @@
    "team": "CIN",
    "opp": "KC",
    "grade": "D",
-   "composite": 3.44,
-   "proj_yards": 13,
+   "composite": 3.45,
+   "proj_yards": 14,
    "td_pct": 7,
    "stat": "Rec Yds",
    "estimated": false
@@ -761,7 +753,7 @@
    "team": "CIN",
    "opp": "KC",
    "grade": "A+",
-   "composite": 7.5,
+   "composite": 7.51,
    "proj_yards": 69,
    "td_pct": 39,
    "stat": "Rec Yds",
@@ -772,8 +764,12 @@
    "position": "WR",
    "team": "CIN",
    "opp": "KC",
-   "grade": "OUT",
-   "composite": 0
+   "grade": "B+",
+   "composite": 5.91,
+   "proj_yards": 62,
+   "td_pct": 44,
+   "stat": "Rec Yds",
+   "estimated": false
   },
   {
    "name": "Andrei Iosivas",
@@ -781,7 +777,7 @@
    "team": "CIN",
    "opp": "KC",
    "grade": "C",
-   "composite": 3.94,
+   "composite": 3.95,
    "proj_yards": 27,
    "td_pct": 13,
    "stat": "Rec Yds",
@@ -793,19 +789,11 @@
    "team": "CIN",
    "opp": "KC",
    "grade": "D",
-   "composite": 3.2,
+   "composite": 3.21,
    "proj_yards": 13,
    "td_pct": 7,
    "stat": "Rec Yds",
    "estimated": true
-  },
-  {
-   "name": "Dohnte Meyers",
-   "position": "WR",
-   "team": "CIN",
-   "opp": "KC",
-   "grade": "C",
-   "composite": 3.64
   },
   {
    "name": "Shedeur Sanders",
@@ -813,12 +801,12 @@
    "team": "CLE",
    "opp": "ATL",
    "grade": "B",
-   "composite": 4.81,
-   "proj_yards": 167,
-   "td_pct": 70,
+   "composite": 4.78,
+   "proj_yards": 166,
+   "td_pct": 69,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 145,
+   "proj_pass_yards": 144,
    "proj_rush_yards": 22
   },
   {
@@ -827,7 +815,7 @@
    "team": "CLE",
    "opp": "ATL",
    "grade": "C",
-   "composite": 4.31
+   "composite": 4.28
   },
   {
    "name": "Quinshon Judkins",
@@ -835,9 +823,9 @@
    "team": "CLE",
    "opp": "ATL",
    "grade": "B+",
-   "composite": 6.31,
+   "composite": 6.3,
    "proj_yards": 46,
-   "td_pct": 43,
+   "td_pct": 42,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -847,9 +835,9 @@
    "team": "CLE",
    "opp": "ATL",
    "grade": "D",
-   "composite": 3.08,
+   "composite": 3.07,
    "proj_yards": 20,
-   "td_pct": 14,
+   "td_pct": 13,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -859,7 +847,7 @@
    "team": "CLE",
    "opp": "ATL",
    "grade": "D",
-   "composite": 2.65,
+   "composite": 2.64,
    "proj_yards": 28,
    "td_pct": 17,
    "stat": "Rush Yds",
@@ -871,9 +859,9 @@
    "team": "CLE",
    "opp": "ATL",
    "grade": "A",
-   "composite": 7.22,
+   "composite": 7.21,
    "proj_yards": 46,
-   "td_pct": 31,
+   "td_pct": 30,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -883,9 +871,9 @@
    "team": "CLE",
    "opp": "ATL",
    "grade": "D",
-   "composite": 2.25,
+   "composite": 2.24,
    "proj_yards": 8,
-   "td_pct": 3,
+   "td_pct": 2,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -895,9 +883,9 @@
    "team": "CLE",
    "opp": "ATL",
    "grade": "B",
-   "composite": 5.38,
-   "proj_yards": 52,
-   "td_pct": 19,
+   "composite": 5.36,
+   "proj_yards": 51,
+   "td_pct": 18,
    "stat": "Rec Yds",
    "estimated": true
   },
@@ -907,9 +895,9 @@
    "team": "CLE",
    "opp": "ATL",
    "grade": "B+",
-   "composite": 5.58,
+   "composite": 5.56,
    "proj_yards": 39,
-   "td_pct": 21,
+   "td_pct": 20,
    "stat": "Rec Yds",
    "estimated": true
   },
@@ -919,7 +907,7 @@
    "team": "CLE",
    "opp": "ATL",
    "grade": "B",
-   "composite": 5.17,
+   "composite": 5.16,
    "proj_yards": 33,
    "td_pct": 14,
    "stat": "Rec Yds",
@@ -930,18 +918,10 @@
    "position": "WR",
    "team": "CLE",
    "opp": "ATL",
-   "grade": "OUT",
-   "composite": 0
-  },
-  {
-   "name": "Tylan Wallace",
-   "position": "WR",
-   "team": "CLE",
-   "opp": "ATL",
    "grade": "D",
-   "composite": 2.47,
-   "proj_yards": 16,
-   "td_pct": 6,
+   "composite": 1.76,
+   "proj_yards": 14,
+   "td_pct": 2,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1040,18 +1020,6 @@
    "estimated": false
   },
   {
-   "name": "Courtland Sutton",
-   "position": "WR",
-   "team": "DEN",
-   "opp": "NYJ",
-   "grade": "B",
-   "composite": 5.29,
-   "proj_yards": 32,
-   "td_pct": 31,
-   "stat": "Rec Yds",
-   "estimated": false
-  },
-  {
    "name": "Pat Bryant",
    "position": "WR",
    "team": "DEN",
@@ -1064,13 +1032,25 @@
    "estimated": false
   },
   {
+   "name": "Courtland Sutton",
+   "position": "WR",
+   "team": "DEN",
+   "opp": "NYJ",
+   "grade": "B",
+   "composite": 5.29,
+   "proj_yards": 32,
+   "td_pct": 31,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
    "name": "Troy Franklin",
    "position": "WR",
    "team": "DEN",
    "opp": "NYJ",
    "grade": "C",
    "composite": 3.67,
-   "proj_yards": 21,
+   "proj_yards": 22,
    "td_pct": 25,
    "stat": "Rec Yds",
    "estimated": false
@@ -1081,7 +1061,7 @@
    "team": "DET",
    "opp": "TEN",
    "grade": "A+",
-   "composite": 8.6,
+   "composite": 8.59,
    "proj_yards": 324,
    "td_pct": 91,
    "stat": "Total Yds",
@@ -1095,7 +1075,7 @@
    "team": "DET",
    "opp": "TEN",
    "grade": "B",
-   "composite": 4.9
+   "composite": 4.89
   },
   {
    "name": "Jahmyr Gibbs",
@@ -1127,7 +1107,7 @@
    "team": "DET",
    "opp": "TEN",
    "grade": "D",
-   "composite": 2.13,
+   "composite": 2.12,
    "proj_yards": 11,
    "td_pct": 6,
    "stat": "Rush Yds",
@@ -1151,8 +1131,8 @@
    "team": "DET",
    "opp": "TEN",
    "grade": "C",
-   "composite": 3.58,
-   "proj_yards": 15,
+   "composite": 3.57,
+   "proj_yards": 16,
    "td_pct": 16,
    "stat": "Rec Yds",
    "estimated": false
@@ -1187,8 +1167,8 @@
    "team": "DET",
    "opp": "TEN",
    "grade": "C",
-   "composite": 4.25,
-   "proj_yards": 29,
+   "composite": 4.24,
+   "proj_yards": 30,
    "td_pct": 29,
    "stat": "Rec Yds",
    "estimated": false
@@ -1294,7 +1274,7 @@
    "opp": "BUF",
    "grade": "B+",
    "composite": 6.43,
-   "proj_yards": 64,
+   "proj_yards": 65,
    "td_pct": 41,
    "stat": "Rec Yds",
    "estimated": false
@@ -1406,16 +1386,16 @@
    "estimated": false
   },
   {
-   "name": "Foster Moreau",
+   "name": "Marlin Klein",
    "position": "TE",
    "team": "HOU",
    "opp": "WSH",
-   "grade": "D",
-   "composite": 3.44,
+   "grade": "C",
+   "composite": 4.36,
    "proj_yards": 15,
-   "td_pct": 3,
+   "td_pct": 7,
    "stat": "Rec Yds",
-   "estimated": false
+   "estimated": true
   },
   {
    "name": "Nico Collins",
@@ -1458,16 +1438,12 @@
    "position": "WR",
    "team": "HOU",
    "opp": "WSH",
-   "grade": "OUT",
-   "composite": 0
-  },
-  {
-   "name": "Tank Dell",
-   "position": "WR",
-   "team": "HOU",
-   "opp": "WSH",
-   "grade": "B",
-   "composite": 4.77
+   "grade": "C",
+   "composite": 4.24,
+   "proj_yards": 39,
+   "td_pct": 29,
+   "stat": "Rec Yds",
+   "estimated": false
   },
   {
    "name": "Anthony Richardson Sr.",
@@ -1508,8 +1484,12 @@
    "position": "RB",
    "team": "IND",
    "opp": "PHI",
-   "grade": "OUT",
-   "composite": 0
+   "grade": "C",
+   "composite": 4.33,
+   "proj_yards": 29,
+   "td_pct": 15,
+   "stat": "Rush Yds",
+   "estimated": true
   },
   {
    "name": "DJ Giddens",
@@ -1540,18 +1520,10 @@
    "position": "TE",
    "team": "IND",
    "opp": "PHI",
-   "grade": "OUT",
-   "composite": 0
-  },
-  {
-   "name": "Drew Ogletree",
-   "position": "TE",
-   "team": "IND",
-   "opp": "PHI",
    "grade": "D",
-   "composite": 1.77,
-   "proj_yards": 7,
-   "td_pct": 6,
+   "composite": 2.09,
+   "proj_yards": 20,
+   "td_pct": 3,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1562,7 +1534,7 @@
    "opp": "PHI",
    "grade": "D",
    "composite": 3.07,
-   "proj_yards": 24,
+   "proj_yards": 25,
    "td_pct": 4,
    "stat": "Rec Yds",
    "estimated": false
@@ -1574,7 +1546,7 @@
    "opp": "PHI",
    "grade": "D",
    "composite": 2.61,
-   "proj_yards": 21,
+   "proj_yards": 22,
    "td_pct": 2,
    "stat": "Rec Yds",
    "estimated": false
@@ -1609,12 +1581,12 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "A",
-   "composite": 6.77,
-   "proj_yards": 274,
-   "td_pct": 89,
+   "composite": 6.75,
+   "proj_yards": 273,
+   "td_pct": 88,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 257,
+   "proj_pass_yards": 256,
    "proj_rush_yards": 17
   },
   {
@@ -1623,37 +1595,29 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B",
-   "composite": 4.97
+   "composite": 4.95
   },
   {
    "name": "Bhayshul Tuten",
    "position": "RB",
    "team": "JAX",
    "opp": "PIT",
-   "grade": "OUT",
-   "composite": 0
-  },
-  {
-   "name": "Chris Rodriguez Jr.",
-   "position": "RB",
-   "team": "JAX",
-   "opp": "PIT",
-   "grade": "C",
-   "composite": 3.58,
-   "proj_yards": 30,
-   "td_pct": 36,
+   "grade": "B",
+   "composite": 4.76,
+   "proj_yards": 47,
+   "td_pct": 43,
    "stat": "Rush Yds",
    "estimated": false
   },
   {
-   "name": "LeQuint Allen Jr.",
+   "name": "J.K. Dobbins",
    "position": "RB",
    "team": "JAX",
    "opp": "PIT",
-   "grade": "D",
-   "composite": 1.61,
-   "proj_yards": 9,
-   "td_pct": 5,
+   "grade": "B",
+   "composite": 4.92,
+   "proj_yards": 39,
+   "td_pct": 37,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -1663,8 +1627,8 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "D",
-   "composite": 2.28,
-   "proj_yards": 20,
+   "composite": 2.27,
+   "proj_yards": 19,
    "td_pct": 11,
    "stat": "Rush Yds",
    "estimated": false
@@ -1674,8 +1638,12 @@
    "position": "TE",
    "team": "JAX",
    "opp": "PIT",
-   "grade": "OUT",
-   "composite": 0
+   "grade": "B+",
+   "composite": 5.62,
+   "proj_yards": 38,
+   "td_pct": 22,
+   "stat": "Rec Yds",
+   "estimated": false
   },
   {
    "name": "Nate Boerkircher",
@@ -1685,29 +1653,21 @@
    "grade": "C",
    "composite": 4.16,
    "proj_yards": 14,
-   "td_pct": 8,
-   "stat": "Rec Yds",
-   "estimated": true
-  },
-  {
-   "name": "Quintin Morris",
-   "position": "TE",
-   "team": "JAX",
-   "opp": "PIT",
-   "grade": "D",
-   "composite": 2.12,
-   "proj_yards": 8,
    "td_pct": 7,
    "stat": "Rec Yds",
-   "estimated": false
+   "estimated": true
   },
   {
    "name": "Parker Washington",
    "position": "WR",
    "team": "JAX",
    "opp": "PIT",
-   "grade": "OUT",
-   "composite": 0
+   "grade": "B+",
+   "composite": 6.32,
+   "proj_yards": 61,
+   "td_pct": 30,
+   "stat": "Rec Yds",
+   "estimated": false
   },
   {
    "name": "Jakobi Meyers",
@@ -1715,21 +1675,9 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B+",
-   "composite": 6.23,
+   "composite": 6.22,
    "proj_yards": 49,
-   "td_pct": 23,
-   "stat": "Rec Yds",
-   "estimated": false
-  },
-  {
-   "name": "Brian Thomas Jr.",
-   "position": "WR",
-   "team": "JAX",
-   "opp": "PIT",
-   "grade": "B",
-   "composite": 4.62,
-   "proj_yards": 28,
-   "td_pct": 20,
+   "td_pct": 22,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1740,20 +1688,20 @@
    "opp": "PIT",
    "grade": "C",
    "composite": 4.46,
-   "proj_yards": 15,
-   "td_pct": 12,
+   "proj_yards": 26,
+   "td_pct": 11,
    "stat": "Rec Yds",
    "estimated": true
   },
   {
-   "name": "Travis Hunter",
+   "name": "Brian Thomas Jr.",
    "position": "WR",
    "team": "JAX",
    "opp": "PIT",
-   "grade": "C",
-   "composite": 3.65,
+   "grade": "B",
+   "composite": 4.62,
    "proj_yards": 28,
-   "td_pct": 12,
+   "td_pct": 19,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1763,12 +1711,12 @@
    "team": "KC",
    "opp": "CIN",
    "grade": "A",
-   "composite": 7.17,
-   "proj_yards": 293,
+   "composite": 7.16,
+   "proj_yards": 292,
    "td_pct": 88,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 276,
+   "proj_pass_yards": 275,
    "proj_rush_yards": 17
   },
   {
@@ -1777,7 +1725,7 @@
    "team": "KC",
    "opp": "CIN",
    "grade": "C",
-   "composite": 4.38
+   "composite": 4.36
   },
   {
    "name": "Kenneth Walker III",
@@ -1797,7 +1745,7 @@
    "team": "KC",
    "opp": "CIN",
    "grade": "B",
-   "composite": 5.4,
+   "composite": 5.39,
    "proj_yards": 32,
    "td_pct": 28,
    "stat": "Rush Yds",
@@ -1809,7 +1757,7 @@
    "team": "KC",
    "opp": "CIN",
    "grade": "C",
-   "composite": 4.08,
+   "composite": 4.07,
    "proj_yards": 13,
    "td_pct": 14,
    "stat": "Rush Yds",
@@ -1823,7 +1771,7 @@
    "grade": "A+",
    "composite": 7.52,
    "proj_yards": 54,
-   "td_pct": 29,
+   "td_pct": 28,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1845,7 +1793,7 @@
    "team": "KC",
    "opp": "CIN",
    "grade": "B+",
-   "composite": 5.89,
+   "composite": 5.88,
    "proj_yards": 52,
    "td_pct": 48,
    "stat": "Rec Yds",
@@ -1869,7 +1817,7 @@
    "team": "KC",
    "opp": "CIN",
    "grade": "B",
-   "composite": 5.16,
+   "composite": 5.15,
    "proj_yards": 40,
    "td_pct": 26,
    "stat": "Rec Yds",
@@ -1881,8 +1829,8 @@
    "team": "KC",
    "opp": "CIN",
    "grade": "C",
-   "composite": 3.87,
-   "proj_yards": 15,
+   "composite": 3.86,
+   "proj_yards": 14,
    "td_pct": 9,
    "stat": "Rec Yds",
    "estimated": true
@@ -1952,7 +1900,7 @@
    "opp": "SF",
    "grade": "B",
    "composite": 5.06,
-   "proj_yards": 29,
+   "proj_yards": 30,
    "td_pct": 21,
    "stat": "Rec Yds",
    "estimated": false
@@ -2000,7 +1948,7 @@
    "opp": "SF",
    "grade": "D",
    "composite": 2.58,
-   "proj_yards": 17,
+   "proj_yards": 18,
    "td_pct": 3,
    "stat": "Rec Yds",
    "estimated": false
@@ -2012,7 +1960,7 @@
    "opp": "SF",
    "grade": "D",
    "composite": 3.11,
-   "proj_yards": 26,
+   "proj_yards": 27,
    "td_pct": 9,
    "stat": "Rec Yds",
    "estimated": false
@@ -2023,13 +1971,13 @@
    "team": "LAC",
    "opp": "LV",
    "grade": "B+",
-   "composite": 6.2,
-   "proj_yards": 230,
+   "composite": 6.21,
+   "proj_yards": 231,
    "td_pct": 80,
    "stat": "Total Yds",
    "estimated": false,
    "proj_pass_yards": 201,
-   "proj_rush_yards": 29
+   "proj_rush_yards": 30
   },
   {
    "name": "DJ Uiagalelei",
@@ -2037,7 +1985,7 @@
    "team": "LAC",
    "opp": "LV",
    "grade": "B+",
-   "composite": 5.9
+   "composite": 5.91
   },
   {
    "name": "Omarion Hampton",
@@ -2047,7 +1995,7 @@
    "grade": "A",
    "composite": 6.71,
    "proj_yards": 54,
-   "td_pct": 41,
+   "td_pct": 42,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -2068,8 +2016,12 @@
    "position": "RB",
    "team": "LAC",
    "opp": "LV",
-   "grade": "OUT",
-   "composite": 0
+   "grade": "D",
+   "composite": 3.31,
+   "proj_yards": 32,
+   "td_pct": 24,
+   "stat": "Rush Yds",
+   "estimated": false
   },
   {
    "name": "Jaleel McLaughlin",
@@ -2084,18 +2036,6 @@
    "estimated": false
   },
   {
-   "name": "Charlie Kolar",
-   "position": "TE",
-   "team": "LAC",
-   "opp": "LV",
-   "grade": "C",
-   "composite": 3.72,
-   "proj_yards": 16,
-   "td_pct": 11,
-   "stat": "Rec Yds",
-   "estimated": false
-  },
-  {
    "name": "David Njoku",
    "position": "TE",
    "team": "LAC",
@@ -2104,6 +2044,18 @@
    "composite": 5.06,
    "proj_yards": 25,
    "td_pct": 23,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
+   "name": "Charlie Kolar",
+   "position": "TE",
+   "team": "LAC",
+   "opp": "LV",
+   "grade": "C",
+   "composite": 3.72,
+   "proj_yards": 16,
+   "td_pct": 11,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2120,18 +2072,6 @@
    "estimated": false
   },
   {
-   "name": "Tre' Harris",
-   "position": "WR",
-   "team": "LAC",
-   "opp": "LV",
-   "grade": "B",
-   "composite": 5.0,
-   "proj_yards": 36,
-   "td_pct": 12,
-   "stat": "Rec Yds",
-   "estimated": false
-  },
-  {
    "name": "Quentin Johnston",
    "position": "WR",
    "team": "LAC",
@@ -2144,12 +2084,16 @@
    "estimated": false
   },
   {
-   "name": "Derius Davis",
+   "name": "Tre' Harris",
    "position": "WR",
    "team": "LAC",
    "opp": "LV",
-   "grade": "OUT",
-   "composite": 0
+   "grade": "B",
+   "composite": 5.01,
+   "proj_yards": 36,
+   "td_pct": 12,
+   "stat": "Rec Yds",
+   "estimated": false
   },
   {
    "name": "KeAndre Lambert-Smith",
@@ -2169,12 +2113,12 @@
    "team": "LV",
    "opp": "LAC",
    "grade": "B",
-   "composite": 4.92,
-   "proj_yards": 227,
+   "composite": 4.9,
+   "proj_yards": 226,
    "td_pct": 83,
    "stat": "Total Yds",
    "estimated": true,
-   "proj_pass_yards": 218,
+   "proj_pass_yards": 217,
    "proj_rush_yards": 9
   },
   {
@@ -2183,7 +2127,7 @@
    "team": "LV",
    "opp": "LAC",
    "grade": "C",
-   "composite": 3.87
+   "composite": 3.85
   },
   {
    "name": "Ashton Jeanty",
@@ -2191,9 +2135,9 @@
    "team": "LV",
    "opp": "LAC",
    "grade": "A",
-   "composite": 6.56,
+   "composite": 6.55,
    "proj_yards": 43,
-   "td_pct": 50,
+   "td_pct": 49,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -2203,7 +2147,7 @@
    "team": "LV",
    "opp": "LAC",
    "grade": "B",
-   "composite": 5.09,
+   "composite": 5.08,
    "proj_yards": 28,
    "td_pct": 30,
    "stat": "Rush Yds",
@@ -2215,7 +2159,7 @@
    "team": "LV",
    "opp": "LAC",
    "grade": "D",
-   "composite": 1.69,
+   "composite": 1.68,
    "proj_yards": 9,
    "td_pct": 5,
    "stat": "Rush Yds",
@@ -2226,8 +2170,12 @@
    "position": "TE",
    "team": "LV",
    "opp": "LAC",
-   "grade": "OUT",
-   "composite": 0
+   "grade": "A+",
+   "composite": 8.25,
+   "proj_yards": 66,
+   "td_pct": 41,
+   "stat": "Rec Yds",
+   "estimated": false
   },
   {
    "name": "Michael Mayer",
@@ -2235,21 +2183,9 @@
    "team": "LV",
    "opp": "LAC",
    "grade": "B+",
-   "composite": 5.88,
+   "composite": 5.87,
    "proj_yards": 36,
    "td_pct": 14,
-   "stat": "Rec Yds",
-   "estimated": false
-  },
-  {
-   "name": "Ian Thomas",
-   "position": "TE",
-   "team": "LV",
-   "opp": "LAC",
-   "grade": "D",
-   "composite": 2.73,
-   "proj_yards": 16,
-   "td_pct": 3,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2259,9 +2195,9 @@
    "team": "LV",
    "opp": "LAC",
    "grade": "B+",
-   "composite": 5.72,
+   "composite": 5.71,
    "proj_yards": 44,
-   "td_pct": 27,
+   "td_pct": 26,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2283,7 +2219,7 @@
    "team": "LV",
    "opp": "LAC",
    "grade": "C",
-   "composite": 3.7,
+   "composite": 3.69,
    "proj_yards": 25,
    "td_pct": 7,
    "stat": "Rec Yds",
@@ -2295,8 +2231,8 @@
    "team": "LV",
    "opp": "LAC",
    "grade": "D",
-   "composite": 1.73,
-   "proj_yards": 17,
+   "composite": 1.72,
+   "proj_yards": 18,
    "td_pct": 3,
    "stat": "Rec Yds",
    "estimated": false
@@ -2366,7 +2302,7 @@
    "opp": "CHI",
    "grade": "C",
    "composite": 4.19,
-   "proj_yards": 27,
+   "proj_yards": 28,
    "td_pct": 12,
    "stat": "Rec Yds",
    "estimated": false
@@ -2426,7 +2362,7 @@
    "opp": "CHI",
    "grade": "D",
    "composite": 2.63,
-   "proj_yards": 20,
+   "proj_yards": 21,
    "td_pct": 7,
    "stat": "Rec Yds",
    "estimated": false
@@ -2437,12 +2373,12 @@
    "team": "MIN",
    "opp": "NE",
    "grade": "B+",
-   "composite": 6.38,
-   "proj_yards": 237,
-   "td_pct": 75,
+   "composite": 6.36,
+   "proj_yards": 236,
+   "td_pct": 74,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 236,
+   "proj_pass_yards": 235,
    "proj_rush_yards": 1
   },
   {
@@ -2451,7 +2387,7 @@
    "team": "MIN",
    "opp": "NE",
    "grade": "B",
-   "composite": 5.48
+   "composite": 5.46
   },
   {
    "name": "Jordan Mason",
@@ -2461,7 +2397,7 @@
    "grade": "B",
    "composite": 5.44,
    "proj_yards": 44,
-   "td_pct": 38,
+   "td_pct": 37,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -2471,9 +2407,9 @@
    "team": "MIN",
    "opp": "NE",
    "grade": "B+",
-   "composite": 5.71,
+   "composite": 5.7,
    "proj_yards": 46,
-   "td_pct": 33,
+   "td_pct": 32,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -2507,7 +2443,7 @@
    "team": "MIN",
    "opp": "NE",
    "grade": "D",
-   "composite": 2.09,
+   "composite": 2.08,
    "proj_yards": 12,
    "td_pct": 3,
    "stat": "Rec Yds",
@@ -2519,7 +2455,7 @@
    "team": "MIN",
    "opp": "NE",
    "grade": "A",
-   "composite": 7.31,
+   "composite": 7.3,
    "proj_yards": 56,
    "td_pct": 22,
    "stat": "Rec Yds",
@@ -2531,9 +2467,9 @@
    "team": "MIN",
    "opp": "NE",
    "grade": "B",
-   "composite": 5.33,
+   "composite": 5.32,
    "proj_yards": 38,
-   "td_pct": 26,
+   "td_pct": 25,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2554,17 +2490,9 @@
    "position": "WR",
    "team": "MIN",
    "opp": "NE",
-   "grade": "OUT",
-   "composite": 0
-  },
-  {
-   "name": "Jeshaun Jones",
-   "position": "WR",
-   "team": "MIN",
-   "opp": "NE",
    "grade": "D",
-   "composite": 1.82,
-   "proj_yards": 40,
+   "composite": 1.8,
+   "proj_yards": 15,
    "td_pct": 3,
    "stat": "Rec Yds",
    "estimated": false
@@ -2575,7 +2503,7 @@
    "team": "NE",
    "opp": "MIN",
    "grade": "C",
-   "composite": 3.83,
+   "composite": 3.84,
    "proj_yards": 204,
    "td_pct": 74,
    "stat": "Total Yds",
@@ -2589,7 +2517,7 @@
    "team": "NE",
    "opp": "MIN",
    "grade": "C",
-   "composite": 3.83
+   "composite": 3.84
   },
   {
    "name": "Rhamondre Stevenson",
@@ -2597,7 +2525,7 @@
    "team": "NE",
    "opp": "MIN",
    "grade": "B+",
-   "composite": 5.52,
+   "composite": 5.53,
    "proj_yards": 43,
    "td_pct": 39,
    "stat": "Rush Yds",
@@ -2609,7 +2537,7 @@
    "team": "NE",
    "opp": "MIN",
    "grade": "D",
-   "composite": 3.18,
+   "composite": 3.19,
    "proj_yards": 31,
    "td_pct": 8,
    "stat": "Rush Yds",
@@ -2621,7 +2549,7 @@
    "team": "NE",
    "opp": "MIN",
    "grade": "D",
-   "composite": 3.38,
+   "composite": 3.39,
    "proj_yards": 10,
    "td_pct": 10,
    "stat": "Rush Yds",
@@ -2633,7 +2561,7 @@
    "team": "NE",
    "opp": "MIN",
    "grade": "B+",
-   "composite": 5.7,
+   "composite": 5.71,
    "proj_yards": 33,
    "td_pct": 25,
    "stat": "Rec Yds",
@@ -2645,7 +2573,7 @@
    "team": "NE",
    "opp": "MIN",
    "grade": "C",
-   "composite": 4.35,
+   "composite": 4.36,
    "proj_yards": 12,
    "td_pct": 10,
    "stat": "Rec Yds",
@@ -2693,7 +2621,7 @@
    "team": "NE",
    "opp": "MIN",
    "grade": "D",
-   "composite": 2.42,
+   "composite": 2.43,
    "proj_yards": 18,
    "td_pct": 11,
    "stat": "Rec Yds",
@@ -2742,18 +2670,6 @@
    "estimated": false
   },
   {
-   "name": "Alvin Kamara",
-   "position": "RB",
-   "team": "NO",
-   "opp": "CAR",
-   "grade": "C",
-   "composite": 4.48,
-   "proj_yards": 27,
-   "td_pct": 14,
-   "stat": "Rush Yds",
-   "estimated": false
-  },
-  {
    "name": "Audric Estime",
    "position": "RB",
    "team": "NO",
@@ -2762,6 +2678,18 @@
    "composite": 4.81,
    "proj_yards": 41,
    "td_pct": 19,
+   "stat": "Rush Yds",
+   "estimated": false
+  },
+  {
+   "name": "Alvin Kamara",
+   "position": "RB",
+   "team": "NO",
+   "opp": "CAR",
+   "grade": "C",
+   "composite": 4.48,
+   "proj_yards": 27,
+   "td_pct": 14,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -2796,7 +2724,7 @@
    "opp": "CAR",
    "grade": "A+",
    "composite": 7.73,
-   "proj_yards": 67,
+   "proj_yards": 68,
    "td_pct": 38,
    "stat": "Rec Yds",
    "estimated": false
@@ -2820,7 +2748,7 @@
    "opp": "CAR",
    "grade": "B",
    "composite": 4.85,
-   "proj_yards": 37,
+   "proj_yards": 38,
    "td_pct": 16,
    "stat": "Rec Yds",
    "estimated": false
@@ -2843,7 +2771,7 @@
    "team": "NYG",
    "opp": "SEA",
    "grade": "C",
-   "composite": 3.92,
+   "composite": 3.93,
    "proj_yards": 187,
    "td_pct": 73,
    "stat": "Total Yds",
@@ -2857,15 +2785,19 @@
    "team": "NYG",
    "opp": "SEA",
    "grade": "D",
-   "composite": 2.87
+   "composite": 2.88
   },
   {
    "name": "Cam Skattebo",
    "position": "RB",
    "team": "NYG",
    "opp": "SEA",
-   "grade": "OUT",
-   "composite": 0
+   "grade": "B",
+   "composite": 5.2,
+   "proj_yards": 48,
+   "td_pct": 47,
+   "stat": "Rush Yds",
+   "estimated": false
   },
   {
    "name": "Devin Singletary",
@@ -2873,8 +2805,8 @@
    "team": "NYG",
    "opp": "SEA",
    "grade": "D",
-   "composite": 3.03,
-   "proj_yards": 22,
+   "composite": 3.04,
+   "proj_yards": 21,
    "td_pct": 22,
    "stat": "Rush Yds",
    "estimated": false
@@ -2885,23 +2817,11 @@
    "team": "NYG",
    "opp": "SEA",
    "grade": "D",
-   "composite": 3.26,
+   "composite": 3.27,
    "proj_yards": 10,
    "td_pct": 10,
    "stat": "Rush Yds",
    "estimated": true
-  },
-  {
-   "name": "Phil Mafah",
-   "position": "RB",
-   "team": "NYG",
-   "opp": "SEA",
-   "grade": "D",
-   "composite": 2.08,
-   "proj_yards": 35,
-   "td_pct": 42,
-   "stat": "Rush Yds",
-   "estimated": false
   },
   {
    "name": "Isaiah Likely",
@@ -2909,7 +2829,7 @@
    "team": "NYG",
    "opp": "SEA",
    "grade": "B+",
-   "composite": 6.47,
+   "composite": 6.48,
    "proj_yards": 41,
    "td_pct": 13,
    "stat": "Rec Yds",
@@ -2921,7 +2841,7 @@
    "team": "NYG",
    "opp": "SEA",
    "grade": "D",
-   "composite": 1.54,
+   "composite": 1.55,
    "proj_yards": 6,
    "td_pct": 2,
    "stat": "Rec Yds",
@@ -2933,7 +2853,7 @@
    "team": "NYG",
    "opp": "SEA",
    "grade": "B+",
-   "composite": 6.28,
+   "composite": 6.29,
    "proj_yards": 50,
    "td_pct": 31,
    "stat": "Rec Yds",
@@ -2945,7 +2865,7 @@
    "team": "NYG",
    "opp": "SEA",
    "grade": "B",
-   "composite": 4.5,
+   "composite": 4.51,
    "proj_yards": 35,
    "td_pct": 15,
    "stat": "Rec Yds",
@@ -2964,13 +2884,13 @@
    "estimated": false
   },
   {
-   "name": "Jalin Hyatt",
+   "name": "Xavier Gipson",
    "position": "WR",
    "team": "NYG",
    "opp": "SEA",
    "grade": "D",
-   "composite": 1.74,
-   "proj_yards": 16,
+   "composite": 1.15,
+   "proj_yards": 21,
    "td_pct": 2,
    "stat": "Rec Yds",
    "estimated": false
@@ -3064,7 +2984,7 @@
    "opp": "DEN",
    "grade": "A",
    "composite": 6.59,
-   "proj_yards": 51,
+   "proj_yards": 52,
    "td_pct": 36,
    "stat": "Rec Yds",
    "estimated": false
@@ -3076,7 +2996,7 @@
    "opp": "DEN",
    "grade": "B",
    "composite": 5.39,
-   "proj_yards": 39,
+   "proj_yards": 40,
    "td_pct": 16,
    "stat": "Rec Yds",
    "estimated": false
@@ -3086,8 +3006,12 @@
    "position": "WR",
    "team": "NYJ",
    "opp": "DEN",
-   "grade": "OUT",
-   "composite": 0
+   "grade": "C",
+   "composite": 4.16,
+   "proj_yards": 23,
+   "td_pct": 15,
+   "stat": "Rec Yds",
+   "estimated": true
   },
   {
    "name": "Isaiah Williams",
@@ -3096,20 +3020,8 @@
    "opp": "DEN",
    "grade": "D",
    "composite": 2.9,
-   "proj_yards": 20,
+   "proj_yards": 21,
    "td_pct": 4,
-   "stat": "Rec Yds",
-   "estimated": false
-  },
-  {
-   "name": "Tim Patrick",
-   "position": "WR",
-   "team": "NYJ",
-   "opp": "DEN",
-   "grade": "D",
-   "composite": 2.52,
-   "proj_yards": 17,
-   "td_pct": 13,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -3160,14 +3072,14 @@
    "estimated": false
   },
   {
-   "name": "AJ Dillon",
+   "name": "Tank Bigsby",
    "position": "RB",
    "team": "PHI",
    "opp": "IND",
-   "grade": "D",
-   "composite": 2.81,
-   "proj_yards": 23,
-   "td_pct": 5,
+   "grade": "C",
+   "composite": 3.76,
+   "proj_yards": 27,
+   "td_pct": 16,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -3176,28 +3088,24 @@
    "position": "TE",
    "team": "PHI",
    "opp": "IND",
-   "grade": "OUT",
-   "composite": 0
-  },
-  {
-   "name": "Johnny Mundt",
-   "position": "TE",
-   "team": "PHI",
-   "opp": "IND",
-   "grade": "D",
-   "composite": 2.78,
-   "proj_yards": 9,
-   "td_pct": 3,
+   "grade": "B+",
+   "composite": 5.94,
+   "proj_yards": 37,
+   "td_pct": 42,
    "stat": "Rec Yds",
    "estimated": false
   },
   {
-   "name": "Zach Ertz",
+   "name": "Eli Stowers",
    "position": "TE",
    "team": "PHI",
    "opp": "IND",
-   "grade": "B",
-   "composite": 4.91
+   "grade": "C",
+   "composite": 4.11,
+   "proj_yards": 14,
+   "td_pct": 7,
+   "stat": "Rec Yds",
+   "estimated": true
   },
   {
    "name": "DeVonta Smith",
@@ -3206,7 +3114,7 @@
    "opp": "IND",
    "grade": "A+",
    "composite": 7.85,
-   "proj_yards": 68,
+   "proj_yards": 69,
    "td_pct": 30,
    "stat": "Rec Yds",
    "estimated": false
@@ -3242,7 +3150,7 @@
    "opp": "IND",
    "grade": "D",
    "composite": 3.25,
-   "proj_yards": 25,
+   "proj_yards": 26,
    "td_pct": 10,
    "stat": "Rec Yds",
    "estimated": false
@@ -3253,7 +3161,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "D",
-   "composite": 3.22,
+   "composite": 3.19,
    "proj_yards": 118,
    "td_pct": 53,
    "stat": "Total Yds",
@@ -3267,7 +3175,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "B",
-   "composite": 4.62
+   "composite": 4.59
   },
   {
    "name": "Jaylen Warren",
@@ -3275,7 +3183,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "B+",
-   "composite": 6.22,
+   "composite": 6.2,
    "proj_yards": 54,
    "td_pct": 39,
    "stat": "Rush Yds",
@@ -3287,7 +3195,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "C",
-   "composite": 4.25,
+   "composite": 4.23,
    "proj_yards": 34,
    "td_pct": 31,
    "stat": "Rush Yds",
@@ -3299,8 +3207,8 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "D",
-   "composite": 1.27,
-   "proj_yards": 33,
+   "composite": 1.25,
+   "proj_yards": 32,
    "td_pct": 4,
    "stat": "Rush Yds",
    "estimated": false
@@ -3311,7 +3219,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "C",
-   "composite": 4.33,
+   "composite": 4.31,
    "proj_yards": 25,
    "td_pct": 17,
    "stat": "Rec Yds",
@@ -3323,7 +3231,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "C",
-   "composite": 4.12,
+   "composite": 4.11,
    "proj_yards": 25,
    "td_pct": 8,
    "stat": "Rec Yds",
@@ -3335,21 +3243,9 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "B+",
-   "composite": 6.11,
+   "composite": 6.1,
    "proj_yards": 41,
    "td_pct": 29,
-   "stat": "Rec Yds",
-   "estimated": false
-  },
-  {
-   "name": "Michael Pittman Jr.",
-   "position": "WR",
-   "team": "PIT",
-   "opp": "JAX",
-   "grade": "B",
-   "composite": 5.09,
-   "proj_yards": 31,
-   "td_pct": 25,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -3359,23 +3255,35 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "B",
-   "composite": 5.04,
-   "proj_yards": 24,
+   "composite": 5.03,
+   "proj_yards": 37,
    "td_pct": 15,
    "stat": "Rec Yds",
    "estimated": true
   },
   {
-   "name": "Roman Wilson",
+   "name": "Michael Pittman Jr.",
+   "position": "WR",
+   "team": "PIT",
+   "opp": "JAX",
+   "grade": "B",
+   "composite": 5.07,
+   "proj_yards": 31,
+   "td_pct": 25,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
+   "name": "Max Hurleman",
    "position": "WR",
    "team": "PIT",
    "opp": "JAX",
    "grade": "C",
-   "composite": 3.69,
-   "proj_yards": 30,
-   "td_pct": 12,
+   "composite": 3.79,
+   "proj_yards": 14,
+   "td_pct": 6,
    "stat": "Rec Yds",
-   "estimated": false
+   "estimated": true
   },
   {
    "name": "Sam Darnold",
@@ -3383,7 +3291,7 @@
    "team": "SEA",
    "opp": "NYG",
    "grade": "B",
-   "composite": 5.37,
+   "composite": 5.35,
    "proj_yards": 225,
    "td_pct": 82,
    "stat": "Total Yds",
@@ -3397,7 +3305,7 @@
    "team": "SEA",
    "opp": "NYG",
    "grade": "D",
-   "composite": 2.37
+   "composite": 2.35
   },
   {
    "name": "Zach Charbonnet",
@@ -3405,7 +3313,7 @@
    "team": "SEA",
    "opp": "NYG",
    "grade": "A",
-   "composite": 6.71,
+   "composite": 6.7,
    "proj_yards": 61,
    "td_pct": 53,
    "stat": "Rush Yds",
@@ -3417,9 +3325,9 @@
    "team": "SEA",
    "opp": "NYG",
    "grade": "B+",
-   "composite": 6.07,
+   "composite": 6.06,
    "proj_yards": 53,
-   "td_pct": 31,
+   "td_pct": 30,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -3429,7 +3337,7 @@
    "team": "SEA",
    "opp": "NYG",
    "grade": "D",
-   "composite": 2.45,
+   "composite": 2.44,
    "proj_yards": 20,
    "td_pct": 6,
    "stat": "Rush Yds",
@@ -3453,8 +3361,8 @@
    "team": "SEA",
    "opp": "NYG",
    "grade": "D",
-   "composite": 1.85,
-   "proj_yards": 8,
+   "composite": 1.84,
+   "proj_yards": 9,
    "td_pct": 3,
    "stat": "Rec Yds",
    "estimated": false
@@ -3477,8 +3385,8 @@
    "team": "SEA",
    "opp": "NYG",
    "grade": "C",
-   "composite": 4.37,
-   "proj_yards": 26,
+   "composite": 4.36,
+   "proj_yards": 27,
    "td_pct": 16,
    "stat": "Rec Yds",
    "estimated": false
@@ -3489,7 +3397,7 @@
    "team": "SEA",
    "opp": "NYG",
    "grade": "B",
-   "composite": 4.71,
+   "composite": 4.7,
    "proj_yards": 31,
    "td_pct": 15,
    "stat": "Rec Yds",
@@ -3503,7 +3411,7 @@
    "grade": "C",
    "composite": 3.58,
    "proj_yards": 28,
-   "td_pct": 38,
+   "td_pct": 37,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -3584,7 +3492,7 @@
    "opp": "LAR",
    "grade": "D",
    "composite": 2.31,
-   "proj_yards": 9,
+   "proj_yards": 10,
    "td_pct": 11,
    "stat": "Rec Yds",
    "estimated": false
@@ -3632,7 +3540,7 @@
    "opp": "LAR",
    "grade": "D",
    "composite": 2.9,
-   "proj_yards": 38,
+   "proj_yards": 39,
    "td_pct": 5,
    "stat": "Rec Yds",
    "estimated": false
@@ -3684,14 +3592,14 @@
    "estimated": false
   },
   {
-   "name": "Josh Williams",
+   "name": "Kenny Gainwell",
    "position": "RB",
    "team": "TB",
    "opp": "BAL",
    "grade": "D",
-   "composite": 1.51,
-   "proj_yards": 26,
-   "td_pct": 5,
+   "composite": 3.44,
+   "proj_yards": 30,
+   "td_pct": 30,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -3738,7 +3646,7 @@
    "opp": "BAL",
    "grade": "B",
    "composite": 5.44,
-   "proj_yards": 35,
+   "proj_yards": 36,
    "td_pct": 20,
    "stat": "Rec Yds",
    "estimated": false
@@ -3762,7 +3670,7 @@
    "opp": "BAL",
    "grade": "C",
    "composite": 3.77,
-   "proj_yards": 37,
+   "proj_yards": 38,
    "td_pct": 3,
    "stat": "Rec Yds",
    "estimated": false
@@ -3773,12 +3681,12 @@
    "team": "TEN",
    "opp": "DET",
    "grade": "A",
-   "composite": 6.61,
-   "proj_yards": 238,
-   "td_pct": 74,
+   "composite": 6.62,
+   "proj_yards": 240,
+   "td_pct": 75,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 220,
+   "proj_pass_yards": 222,
    "proj_rush_yards": 18
   },
   {
@@ -3787,7 +3695,7 @@
    "team": "TEN",
    "opp": "DET",
    "grade": "B",
-   "composite": 4.81
+   "composite": 4.82
   },
   {
    "name": "Tony Pollard",
@@ -3795,9 +3703,9 @@
    "team": "TEN",
    "opp": "DET",
    "grade": "A",
-   "composite": 6.91,
-   "proj_yards": 63,
-   "td_pct": 43,
+   "composite": 6.92,
+   "proj_yards": 64,
+   "td_pct": 44,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -3831,7 +3739,7 @@
    "team": "TEN",
    "opp": "DET",
    "grade": "B",
-   "composite": 4.75,
+   "composite": 4.76,
    "proj_yards": 23,
    "td_pct": 14,
    "stat": "Rec Yds",
@@ -3844,7 +3752,7 @@
    "opp": "DET",
    "grade": "C",
    "composite": 3.81,
-   "proj_yards": 14,
+   "proj_yards": 15,
    "td_pct": 12,
    "stat": "Rec Yds",
    "estimated": false
@@ -3857,7 +3765,7 @@
    "grade": "B+",
    "composite": 6.24,
    "proj_yards": 53,
-   "td_pct": 28,
+   "td_pct": 29,
    "stat": "Rec Yds",
    "estimated": true
   },
@@ -3868,20 +3776,8 @@
    "opp": "DET",
    "grade": "B",
    "composite": 4.93,
-   "proj_yards": 32,
+   "proj_yards": 33,
    "td_pct": 22,
-   "stat": "Rec Yds",
-   "estimated": false
-  },
-  {
-   "name": "Calvin Ridley",
-   "position": "WR",
-   "team": "TEN",
-   "opp": "DET",
-   "grade": "C",
-   "composite": 3.98,
-   "proj_yards": 34,
-   "td_pct": 5,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -3891,9 +3787,21 @@
    "team": "TEN",
    "opp": "DET",
    "grade": "D",
-   "composite": 2.97,
-   "proj_yards": 38,
+   "composite": 2.98,
+   "proj_yards": 40,
    "td_pct": 4,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
+   "name": "Calvin Ridley",
+   "position": "WR",
+   "team": "TEN",
+   "opp": "DET",
+   "grade": "C",
+   "composite": 3.99,
+   "proj_yards": 34,
+   "td_pct": 5,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -3974,7 +3882,7 @@
    "opp": "HOU",
    "grade": "D",
    "composite": 2.91,
-   "proj_yards": 14,
+   "proj_yards": 15,
    "td_pct": 6,
    "stat": "Rec Yds",
    "estimated": false
@@ -4006,7 +3914,7 @@
    "opp": "HOU",
    "grade": "C",
    "composite": 4.31,
-   "proj_yards": 35,
+   "proj_yards": 36,
    "td_pct": 12,
    "stat": "Rec Yds",
    "estimated": false
@@ -4018,7 +3926,7 @@
    "opp": "HOU",
    "grade": "D",
    "composite": 3.3,
-   "proj_yards": 21,
+   "proj_yards": 22,
    "td_pct": 8,
    "stat": "Rec Yds",
    "estimated": false
@@ -4313,10 +4221,10 @@
    "away": "MIN",
    "favorite": "MIN",
    "strength": "clear lean",
-   "margin": -1.24,
-   "model_margin": -0.34,
-   "vegas_margin": -1.83,
-   "spread": 5.5
+   "margin": -1.03,
+   "model_margin": -0.33,
+   "vegas_margin": -1.5,
+   "spread": 4.5
   },
   {
    "game_id": "401873119",
@@ -4324,10 +4232,10 @@
    "away": "KC",
    "favorite": "KC",
    "strength": "clear lean",
-   "margin": -1.07,
-   "model_margin": -1.18,
-   "vegas_margin": -1.0,
-   "spread": 3.0
+   "margin": -0.91,
+   "model_margin": -1.04,
+   "vegas_margin": -0.83,
+   "spread": 2.5
   },
   {
    "game_id": "401873110",
@@ -4336,7 +4244,7 @@
    "favorite": "CLE",
    "strength": "clear lean",
    "margin": 0.92,
-   "model_margin": 0.06,
+   "model_margin": 0.04,
    "vegas_margin": 1.5,
    "spread": -4.5
   },
@@ -4346,10 +4254,10 @@
    "away": "TEN",
    "favorite": "DET",
    "strength": "strong lean",
-   "margin": 2.77,
-   "model_margin": 2.68,
-   "vegas_margin": 2.83,
-   "spread": -8.5
+   "margin": 2.57,
+   "model_margin": 2.67,
+   "vegas_margin": 2.5,
+   "spread": -7.5
   },
   {
    "game_id": "401873111",
@@ -4379,8 +4287,8 @@
    "away": "IND",
    "favorite": "PHI",
    "strength": "clear lean",
-   "margin": 1.04,
-   "model_margin": 1.09,
+   "margin": 1.07,
+   "model_margin": 1.16,
    "vegas_margin": 1.0,
    "spread": -3.0
   },
@@ -4390,8 +4298,8 @@
    "away": "HOU",
    "favorite": "HOU",
    "strength": "clear lean",
-   "margin": -1.24,
-   "model_margin": -1.86,
+   "margin": -1.26,
+   "model_margin": -1.89,
    "vegas_margin": -0.83,
    "spread": 2.5
   },
@@ -4412,8 +4320,8 @@
    "away": "TB",
    "favorite": "BAL",
    "strength": "slight lean",
-   "margin": 0.67,
-   "model_margin": 0.42,
+   "margin": 0.65,
+   "model_margin": 0.37,
    "vegas_margin": 0.83,
    "spread": -2.5
   },
@@ -4423,10 +4331,10 @@
    "away": "LAC",
    "favorite": "LV",
    "strength": "slight lean",
-   "margin": 0.39,
-   "model_margin": -0.77,
-   "vegas_margin": 1.17,
-   "spread": -3.5
+   "margin": 0.41,
+   "model_margin": -0.48,
+   "vegas_margin": 1.0,
+   "spread": -3.0
   },
   {
    "game_id": "401873120",
@@ -4445,10 +4353,10 @@
    "away": "NYG",
    "favorite": "SEA",
    "strength": "strong lean",
-   "margin": 2.31,
-   "model_margin": 2.03,
-   "vegas_margin": 2.5,
-   "spread": -7.5
+   "margin": 2.11,
+   "model_margin": 1.77,
+   "vegas_margin": 2.33,
+   "spread": -7.0
   },
   {
    "game_id": "401873122",
@@ -4467,8 +4375,8 @@
    "away": "PIT",
    "favorite": "JAX",
    "strength": "strong lean",
-   "margin": 1.56,
-   "model_margin": 0.65,
+   "margin": 1.8,
+   "model_margin": 1.25,
    "vegas_margin": 2.17,
    "spread": -6.5
   }
