@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "logged_at": "2026-12-12T10:10:15",
+ "logged_at": "2026-12-14T02:11:57",
  "predictions": [
   {
    "name": "Andy Dalton",
@@ -18,12 +18,13 @@
    "proj_rush_yards": 0
   },
   {
-   "name": "Jack Strand",
+   "name": "Daniel Jones",
    "position": "QB",
    "team": "ATL",
    "opp": "CLE",
-   "grade": "C",
-   "composite": 3.81
+   "grade": "B",
+   "composite": 4.53,
+   "late": true
   },
   {
    "name": "Bijan Robinson",
@@ -484,6 +485,19 @@
    "estimated": false
   },
   {
+   "name": "Mitchell Evans",
+   "position": "TE",
+   "team": "CAR",
+   "opp": "NO",
+   "grade": "C",
+   "composite": 3.83,
+   "late": true,
+   "proj_yards": 21,
+   "td_pct": 11,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
    "name": "Tetairoa McMillan",
    "position": "WR",
    "team": "CAR",
@@ -588,6 +602,19 @@
    "td_pct": 15,
    "stat": "Rush Yds",
    "estimated": true
+  },
+  {
+   "name": "Roschon Johnson",
+   "position": "RB",
+   "team": "CHI",
+   "opp": "MIA",
+   "grade": "D",
+   "composite": 2.42,
+   "late": true,
+   "proj_yards": 23,
+   "td_pct": 6,
+   "stat": "Rush Yds",
+   "estimated": false
   },
   {
    "name": "Colston Loveland",
@@ -850,6 +877,19 @@
    "estimated": false
   },
   {
+   "name": "Hassan Haskins",
+   "position": "RB",
+   "team": "CLE",
+   "opp": "ATL",
+   "grade": "D",
+   "composite": 2.16,
+   "late": true,
+   "proj_yards": 15,
+   "td_pct": 6,
+   "stat": "Rush Yds",
+   "estimated": false
+  },
+  {
    "name": "Harold Fannin Jr.",
    "position": "TE",
    "team": "CLE",
@@ -1094,6 +1134,19 @@
    "composite": 3.0,
    "proj_yards": 25,
    "td_pct": 7,
+   "stat": "Rush Yds",
+   "estimated": false
+  },
+  {
+   "name": "Isiah Pacheco",
+   "position": "RB",
+   "team": "DET",
+   "opp": "TEN",
+   "grade": "B",
+   "composite": 5.39,
+   "late": true,
+   "proj_yards": 43,
+   "td_pct": 25,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -1358,14 +1411,15 @@
    "estimated": false
   },
   {
-   "name": "British Brooks",
+   "name": "Jawhar Jordan",
    "position": "RB",
    "team": "HOU",
    "opp": "WSH",
-   "grade": "D",
-   "composite": 2.15,
-   "proj_yards": 13,
-   "td_pct": 6,
+   "grade": "C",
+   "composite": 4.25,
+   "late": true,
+   "proj_yards": 45,
+   "td_pct": 10,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -1504,6 +1558,15 @@
    "estimated": false
   },
   {
+   "name": "Davon Booth",
+   "position": "RB",
+   "team": "IND",
+   "opp": "PHI",
+   "grade": "C",
+   "composite": 4.23,
+   "late": true
+  },
+  {
    "name": "Tyler Warren",
    "position": "TE",
    "team": "IND",
@@ -1589,13 +1652,13 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "A",
-   "composite": 6.73,
-   "proj_yards": 271,
-   "td_pct": 88,
+   "composite": 6.71,
+   "proj_yards": 269,
+   "td_pct": 87,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 254,
-   "proj_rush_yards": 17
+   "proj_pass_yards": 253,
+   "proj_rush_yards": 16
   },
   {
    "name": "Quinn Ewers",
@@ -1603,7 +1666,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B",
-   "composite": 4.93
+   "composite": 4.91
   },
   {
    "name": "Bhayshul Tuten",
@@ -1611,9 +1674,9 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B",
-   "composite": 4.75,
+   "composite": 4.73,
    "proj_yards": 46,
-   "td_pct": 42,
+   "td_pct": 41,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -1623,9 +1686,9 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B",
-   "composite": 4.91,
+   "composite": 4.9,
    "proj_yards": 39,
-   "td_pct": 37,
+   "td_pct": 36,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -1635,9 +1698,9 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "D",
-   "composite": 2.26,
+   "composite": 2.25,
    "proj_yards": 19,
-   "td_pct": 11,
+   "td_pct": 10,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -1647,9 +1710,9 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B+",
-   "composite": 6.01,
+   "composite": 6.0,
    "proj_yards": 37,
-   "td_pct": 22,
+   "td_pct": 21,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1659,7 +1722,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "C",
-   "composite": 4.15,
+   "composite": 4.14,
    "proj_yards": 14,
    "td_pct": 7,
    "stat": "Rec Yds",
@@ -1670,12 +1733,8 @@
    "position": "WR",
    "team": "JAX",
    "opp": "PIT",
-   "grade": "B+",
-   "composite": 6.31,
-   "proj_yards": 61,
-   "td_pct": 29,
-   "stat": "Rec Yds",
-   "estimated": false
+   "grade": "OUT",
+   "composite": 0
   },
   {
    "name": "Jakobi Meyers",
@@ -1683,9 +1742,9 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B+",
-   "composite": 5.81,
-   "proj_yards": 49,
-   "td_pct": 22,
+   "composite": 6.21,
+   "proj_yards": 48,
+   "td_pct": 21,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1696,7 +1755,7 @@
    "opp": "PIT",
    "grade": "C",
    "composite": 4.45,
-   "proj_yards": 26,
+   "proj_yards": 25,
    "td_pct": 11,
    "stat": "Rec Yds",
    "estimated": true
@@ -1708,8 +1767,20 @@
    "opp": "PIT",
    "grade": "B",
    "composite": 4.61,
+   "proj_yards": 27,
+   "td_pct": 18,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
+   "name": "Travis Hunter",
+   "position": "WR",
+   "team": "JAX",
+   "opp": "PIT",
+   "grade": "C",
+   "composite": 3.63,
    "proj_yards": 28,
-   "td_pct": 19,
+   "td_pct": 11,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2040,6 +2111,19 @@
    "estimated": false
   },
   {
+   "name": "Amar Johnson",
+   "position": "RB",
+   "team": "LAC",
+   "opp": "LV",
+   "grade": "D",
+   "composite": 2.11,
+   "late": true,
+   "proj_yards": 33,
+   "td_pct": 6,
+   "stat": "Rush Yds",
+   "estimated": false
+  },
+  {
    "name": "David Njoku",
    "position": "TE",
    "team": "LAC",
@@ -2108,6 +2192,19 @@
    "composite": 3.16,
    "proj_yards": 24,
    "td_pct": 9,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
+   "name": "Derius Davis",
+   "position": "WR",
+   "team": "LAC",
+   "opp": "LV",
+   "grade": "D",
+   "composite": 2.3,
+   "late": true,
+   "proj_yards": 16,
+   "td_pct": 3,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2300,14 +2397,15 @@
    "estimated": true
   },
   {
-   "name": "De'Von Achane",
+   "name": "Carlos Washington Jr.",
    "position": "RB",
    "team": "MIA",
    "opp": "CHI",
-   "grade": "A",
-   "composite": 6.92,
-   "proj_yards": 54,
-   "td_pct": 45,
+   "grade": "D",
+   "composite": 2.1,
+   "late": true,
+   "proj_yards": 37,
+   "td_pct": 4,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -2518,6 +2616,19 @@
    "composite": 2.78,
    "proj_yards": 22,
    "td_pct": 9,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
+   "name": "Jeshaun Jones",
+   "position": "WR",
+   "team": "MIN",
+   "opp": "NE",
+   "grade": "D",
+   "composite": 1.84,
+   "late": true,
+   "proj_yards": 42,
+   "td_pct": 3,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2791,6 +2902,28 @@
    "estimated": true
   },
   {
+   "name": "Barion Brown",
+   "position": "WR",
+   "team": "NO",
+   "opp": "CAR",
+   "grade": "OUT",
+   "composite": 0,
+   "late": true
+  },
+  {
+   "name": "Cedric Tillman",
+   "position": "WR",
+   "team": "NO",
+   "opp": "CAR",
+   "grade": "C",
+   "composite": 3.85,
+   "late": true,
+   "proj_yards": 27,
+   "td_pct": 14,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
    "name": "J.J. McCarthy",
    "position": "QB",
    "team": "NYG",
@@ -2825,6 +2958,19 @@
    "estimated": false
   },
   {
+   "name": "Tyrone Tracy Jr.",
+   "position": "RB",
+   "team": "NYG",
+   "opp": "SEA",
+   "grade": "D",
+   "composite": 3.29,
+   "late": true,
+   "proj_yards": 22,
+   "td_pct": 24,
+   "stat": "Rush Yds",
+   "estimated": false
+  },
+  {
    "name": "Devin Singletary",
    "position": "RB",
    "team": "NYG",
@@ -2835,18 +2981,6 @@
    "td_pct": 22,
    "stat": "Rush Yds",
    "estimated": false
-  },
-  {
-   "name": "Greg Desrosiers Jr.",
-   "position": "RB",
-   "team": "NYG",
-   "opp": "SEA",
-   "grade": "D",
-   "composite": 3.24,
-   "proj_yards": 10,
-   "td_pct": 10,
-   "stat": "Rush Yds",
-   "estimated": true
   },
   {
    "name": "Isaiah Likely",
@@ -3085,18 +3219,6 @@
    "estimated": false
   },
   {
-   "name": "Will Shipley",
-   "position": "RB",
-   "team": "PHI",
-   "opp": "IND",
-   "grade": "D",
-   "composite": 3.28,
-   "proj_yards": 21,
-   "td_pct": 9,
-   "stat": "Rush Yds",
-   "estimated": false
-  },
-  {
    "name": "Tank Bigsby",
    "position": "RB",
    "team": "PHI",
@@ -3105,6 +3227,18 @@
    "composite": 3.77,
    "proj_yards": 27,
    "td_pct": 17,
+   "stat": "Rush Yds",
+   "estimated": false
+  },
+  {
+   "name": "Will Shipley",
+   "position": "RB",
+   "team": "PHI",
+   "opp": "IND",
+   "grade": "D",
+   "composite": 3.28,
+   "proj_yards": 21,
+   "td_pct": 9,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -3194,12 +3328,12 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "D",
-   "composite": 3.18,
-   "proj_yards": 118,
+   "composite": 3.15,
+   "proj_yards": 119,
    "td_pct": 53,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 116,
+   "proj_pass_yards": 117,
    "proj_rush_yards": 2
   },
   {
@@ -3208,7 +3342,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "B",
-   "composite": 4.58
+   "composite": 4.55
   },
   {
    "name": "Jaylen Warren",
@@ -3216,7 +3350,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "B+",
-   "composite": 6.2,
+   "composite": 6.19,
    "proj_yards": 54,
    "td_pct": 39,
    "stat": "Rush Yds",
@@ -3228,7 +3362,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "C",
-   "composite": 4.23,
+   "composite": 4.22,
    "proj_yards": 34,
    "td_pct": 31,
    "stat": "Rush Yds",
@@ -3240,7 +3374,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "D",
-   "composite": 1.25,
+   "composite": 1.24,
    "proj_yards": 32,
    "td_pct": 4,
    "stat": "Rush Yds",
@@ -3252,7 +3386,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "C",
-   "composite": 4.31,
+   "composite": 4.3,
    "proj_yards": 25,
    "td_pct": 17,
    "stat": "Rec Yds",
@@ -3264,7 +3398,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "C",
-   "composite": 4.1,
+   "composite": 4.09,
    "proj_yards": 25,
    "td_pct": 8,
    "stat": "Rec Yds",
@@ -3709,6 +3843,19 @@
    "estimated": false
   },
   {
+   "name": "Tez Johnson",
+   "position": "WR",
+   "team": "TB",
+   "opp": "BAL",
+   "grade": "C",
+   "composite": 4.07,
+   "late": true,
+   "proj_yards": 29,
+   "td_pct": 23,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
    "name": "Cam Ward",
    "position": "QB",
    "team": "TEN",
@@ -3977,21 +4124,21 @@
    "estimated": false
   },
   {
-   "name": "NE Defense",
+   "name": "GB Defense",
    "position": "DEF",
-   "team": "NE",
-   "opp": "MIN",
-   "grade": "A+",
-   "composite": 8.0,
+   "team": "GB",
+   "opp": "BUF",
+   "grade": "D",
+   "composite": 3.2,
    "proj_pts_allowed": 22.0
   },
   {
-   "name": "MIN Defense",
+   "name": "BUF Defense",
    "position": "DEF",
-   "team": "MIN",
-   "opp": "NE",
-   "grade": "C",
-   "composite": 4.0,
+   "team": "BUF",
+   "opp": "GB",
+   "grade": "B",
+   "composite": 4.7,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4211,21 +4358,21 @@
    "proj_pts_allowed": 22.0
   },
   {
-   "name": "GB Defense",
+   "name": "NE Defense",
    "position": "DEF",
-   "team": "GB",
-   "opp": "BUF",
-   "grade": "D",
-   "composite": 3.2,
+   "team": "NE",
+   "opp": "MIN",
+   "grade": "A+",
+   "composite": 8.0,
    "proj_pts_allowed": 22.0
   },
   {
-   "name": "BUF Defense",
+   "name": "MIN Defense",
    "position": "DEF",
-   "team": "BUF",
-   "opp": "GB",
-   "grade": "B",
-   "composite": 4.7,
+   "team": "MIN",
+   "opp": "NE",
+   "grade": "C",
+   "composite": 4.0,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4234,7 +4381,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "A",
-   "composite": 6.8,
+   "composite": 6.9,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4243,21 +4390,21 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "C",
-   "composite": 4.2,
+   "composite": 4.1,
    "proj_pts_allowed": 22.0
   }
  ],
  "leans": [
   {
-   "game_id": "401873109",
-   "home": "NE",
-   "away": "MIN",
-   "favorite": "MIN",
-   "strength": "clear lean",
-   "margin": -1.04,
-   "model_margin": -0.35,
-   "vegas_margin": -1.5,
-   "spread": 4.5
+   "game_id": "401873122",
+   "home": "GB",
+   "away": "BUF",
+   "favorite": "BUF",
+   "strength": "slight lean",
+   "margin": -0.62,
+   "model_margin": -0.29,
+   "vegas_margin": -0.83,
+   "spread": 2.5
   },
   {
    "game_id": "401873119",
@@ -4392,15 +4539,15 @@
    "spread": -9.5
   },
   {
-   "game_id": "401873122",
-   "home": "GB",
-   "away": "BUF",
-   "favorite": "BUF",
-   "strength": "slight lean",
-   "margin": -0.62,
-   "model_margin": -0.29,
-   "vegas_margin": -0.83,
-   "spread": 2.5
+   "game_id": "401873109",
+   "home": "NE",
+   "away": "MIN",
+   "favorite": "MIN",
+   "strength": "clear lean",
+   "margin": -1.04,
+   "model_margin": -0.35,
+   "vegas_margin": -1.5,
+   "spread": 4.5
   },
   {
    "game_id": "401873123",
@@ -4408,8 +4555,8 @@
    "away": "PIT",
    "favorite": "JAX",
    "strength": "strong lean",
-   "margin": 1.8,
-   "model_margin": 1.25,
+   "margin": 1.78,
+   "model_margin": 1.21,
    "vegas_margin": 2.17,
    "spread": -6.5
   }
