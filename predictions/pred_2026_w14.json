@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "logged_at": "2026-12-14T02:41:05",
+ "logged_at": "2026-12-14T03:47:20",
  "predictions": [
   {
    "name": "Andy Dalton",
@@ -1315,6 +1315,19 @@
    "td_pct": 7,
    "stat": "Rec Yds",
    "estimated": true
+  },
+  {
+   "name": "Jonnu Smith",
+   "position": "TE",
+   "team": "GB",
+   "opp": "BUF",
+   "grade": "C",
+   "composite": 3.97,
+   "late": true,
+   "proj_yards": 20,
+   "td_pct": 16,
+   "stat": "Rec Yds",
+   "estimated": false
   },
   {
    "name": "Christian Watson",
