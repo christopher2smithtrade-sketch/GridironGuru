@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "logged_at": "2026-12-14T06:29:06",
+ "logged_at": "2026-12-14T07:51:35",
  "predictions": [
   {
    "name": "Andy Dalton",
@@ -2888,18 +2888,6 @@
    "td_pct": 16,
    "stat": "Rec Yds",
    "estimated": false
-  },
-  {
-   "name": "Bryce Lance",
-   "position": "WR",
-   "team": "NO",
-   "opp": "CAR",
-   "grade": "C",
-   "composite": 3.95,
-   "proj_yards": 14,
-   "td_pct": 6,
-   "stat": "Rec Yds",
-   "estimated": true
   },
   {
    "name": "Barion Brown",
