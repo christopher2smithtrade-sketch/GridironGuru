@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "logged_at": "2026-12-14T05:20:13",
+ "logged_at": "2026-12-14T05:55:23",
  "predictions": [
   {
    "name": "Andy Dalton",
@@ -1665,7 +1665,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "A",
-   "composite": 6.7,
+   "composite": 6.67,
    "proj_yards": 268,
    "td_pct": 87,
    "stat": "Total Yds",
@@ -1679,7 +1679,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B",
-   "composite": 4.9
+   "composite": 4.87
   },
   {
    "name": "Bhayshul Tuten",
@@ -3341,7 +3341,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "D",
-   "composite": 3.16,
+   "composite": 3.11,
    "proj_yards": 119,
    "td_pct": 53,
    "stat": "Total Yds",
@@ -3355,7 +3355,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "B",
-   "composite": 4.56
+   "composite": 4.51
   },
   {
    "name": "Jaylen Warren",
