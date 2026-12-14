@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "logged_at": "2026-12-14T04:22:34",
+ "logged_at": "2026-12-14T05:20:13",
  "predictions": [
   {
    "name": "Andy Dalton",
@@ -1665,12 +1665,12 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "A",
-   "composite": 6.71,
-   "proj_yards": 269,
+   "composite": 6.7,
+   "proj_yards": 268,
    "td_pct": 87,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 253,
+   "proj_pass_yards": 252,
    "proj_rush_yards": 16
   },
   {
@@ -1679,7 +1679,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B",
-   "composite": 4.91
+   "composite": 4.9
   },
   {
    "name": "Bhayshul Tuten",
@@ -1687,7 +1687,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B",
-   "composite": 4.73,
+   "composite": 4.72,
    "proj_yards": 46,
    "td_pct": 41,
    "stat": "Rush Yds",
@@ -1699,8 +1699,8 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B",
-   "composite": 4.9,
-   "proj_yards": 39,
+   "composite": 4.89,
+   "proj_yards": 38,
    "td_pct": 36,
    "stat": "Rush Yds",
    "estimated": false
@@ -1711,7 +1711,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "D",
-   "composite": 2.25,
+   "composite": 2.24,
    "proj_yards": 19,
    "td_pct": 10,
    "stat": "Rush Yds",
@@ -1723,7 +1723,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B+",
-   "composite": 6.0,
+   "composite": 5.99,
    "proj_yards": 37,
    "td_pct": 21,
    "stat": "Rec Yds",
@@ -1735,7 +1735,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "C",
-   "composite": 4.14,
+   "composite": 4.13,
    "proj_yards": 14,
    "td_pct": 7,
    "stat": "Rec Yds",
@@ -1767,7 +1767,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "C",
-   "composite": 4.45,
+   "composite": 4.44,
    "proj_yards": 25,
    "td_pct": 11,
    "stat": "Rec Yds",
@@ -1779,7 +1779,7 @@
    "team": "JAX",
    "opp": "PIT",
    "grade": "B",
-   "composite": 4.61,
+   "composite": 4.6,
    "proj_yards": 27,
    "td_pct": 18,
    "stat": "Rec Yds",
@@ -3341,7 +3341,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "D",
-   "composite": 3.15,
+   "composite": 3.16,
    "proj_yards": 119,
    "td_pct": 53,
    "stat": "Total Yds",
@@ -3355,7 +3355,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "B",
-   "composite": 4.55
+   "composite": 4.56
   },
   {
    "name": "Jaylen Warren",
@@ -3411,7 +3411,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "C",
-   "composite": 4.09,
+   "composite": 4.1,
    "proj_yards": 25,
    "td_pct": 8,
    "stat": "Rec Yds",
@@ -3423,7 +3423,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "B+",
-   "composite": 6.09,
+   "composite": 6.1,
    "proj_yards": 41,
    "td_pct": 29,
    "stat": "Rec Yds",
@@ -3435,7 +3435,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "B",
-   "composite": 5.02,
+   "composite": 5.03,
    "proj_yards": 37,
    "td_pct": 15,
    "stat": "Rec Yds",
@@ -3459,7 +3459,7 @@
    "team": "PIT",
    "opp": "JAX",
    "grade": "C",
-   "composite": 3.78,
+   "composite": 3.79,
    "proj_yards": 14,
    "td_pct": 6,
    "stat": "Rec Yds",
@@ -4137,21 +4137,39 @@
    "estimated": false
   },
   {
-   "name": "GB Defense",
+   "name": "JAX Defense",
    "position": "DEF",
-   "team": "GB",
-   "opp": "BUF",
-   "grade": "D",
-   "composite": 3.2,
+   "team": "JAX",
+   "opp": "PIT",
+   "grade": "A",
+   "composite": 6.9,
    "proj_pts_allowed": 22.0
   },
   {
-   "name": "BUF Defense",
+   "name": "PIT Defense",
    "position": "DEF",
-   "team": "BUF",
-   "opp": "GB",
-   "grade": "B",
-   "composite": 4.7,
+   "team": "PIT",
+   "opp": "JAX",
+   "grade": "C",
+   "composite": 4.1,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "NE Defense",
+   "position": "DEF",
+   "team": "NE",
+   "opp": "MIN",
+   "grade": "A+",
+   "composite": 8.0,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "MIN Defense",
+   "position": "DEF",
+   "team": "MIN",
+   "opp": "NE",
+   "grade": "C",
+   "composite": 4.0,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4371,53 +4389,46 @@
    "proj_pts_allowed": 22.0
   },
   {
-   "name": "NE Defense",
+   "name": "GB Defense",
    "position": "DEF",
-   "team": "NE",
-   "opp": "MIN",
-   "grade": "A+",
-   "composite": 8.0,
+   "team": "GB",
+   "opp": "BUF",
+   "grade": "D",
+   "composite": 3.2,
    "proj_pts_allowed": 22.0
   },
   {
-   "name": "MIN Defense",
+   "name": "BUF Defense",
    "position": "DEF",
-   "team": "MIN",
-   "opp": "NE",
-   "grade": "C",
-   "composite": 4.0,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "JAX Defense",
-   "position": "DEF",
-   "team": "JAX",
-   "opp": "PIT",
-   "grade": "A",
-   "composite": 6.9,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "PIT Defense",
-   "position": "DEF",
-   "team": "PIT",
-   "opp": "JAX",
-   "grade": "C",
-   "composite": 4.1,
+   "team": "BUF",
+   "opp": "GB",
+   "grade": "B",
+   "composite": 4.7,
    "proj_pts_allowed": 22.0
   }
  ],
  "leans": [
   {
-   "game_id": "401873122",
-   "home": "GB",
-   "away": "BUF",
-   "favorite": "BUF",
-   "strength": "slight lean",
-   "margin": -0.62,
-   "model_margin": -0.29,
-   "vegas_margin": -0.83,
-   "spread": 2.5
+   "game_id": "401873123",
+   "home": "JAX",
+   "away": "PIT",
+   "favorite": "JAX",
+   "strength": "strong lean",
+   "margin": 1.68,
+   "model_margin": 1.2,
+   "vegas_margin": 2.0,
+   "spread": -6.0
+  },
+  {
+   "game_id": "401873109",
+   "home": "NE",
+   "away": "MIN",
+   "favorite": "MIN",
+   "strength": "clear lean",
+   "margin": -1.04,
+   "model_margin": -0.35,
+   "vegas_margin": -1.5,
+   "spread": 4.5
   },
   {
    "game_id": "401873119",
@@ -4552,26 +4563,15 @@
    "spread": -9.5
   },
   {
-   "game_id": "401873109",
-   "home": "NE",
-   "away": "MIN",
-   "favorite": "MIN",
-   "strength": "clear lean",
-   "margin": -1.04,
-   "model_margin": -0.35,
-   "vegas_margin": -1.5,
-   "spread": 4.5
-  },
-  {
-   "game_id": "401873123",
-   "home": "JAX",
-   "away": "PIT",
-   "favorite": "JAX",
-   "strength": "strong lean",
-   "margin": 1.78,
-   "model_margin": 1.21,
-   "vegas_margin": 2.17,
-   "spread": -6.5
+   "game_id": "401873122",
+   "home": "GB",
+   "away": "BUF",
+   "favorite": "BUF",
+   "strength": "slight lean",
+   "margin": -0.62,
+   "model_margin": -0.29,
+   "vegas_margin": -0.83,
+   "spread": 2.5
   }
  ]
 }
