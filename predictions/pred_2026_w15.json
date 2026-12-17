@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "logged_at": "2026-12-17T22:33:39",
+ "logged_at": "2026-12-17T23:05:13",
  "predictions": [
   {
    "name": "Kedon Slovis",
@@ -3262,8 +3262,8 @@
    "position": "WR",
    "team": "NYJ",
    "opp": "ARI",
-   "grade": "B",
-   "composite": 5.33,
+   "grade": "B+",
+   "composite": 5.73,
    "proj_yards": 42,
    "td_pct": 19,
    "stat": "Rec Yds",
@@ -4632,8 +4632,8 @@
    "away": "NYJ",
    "favorite": "NYJ",
    "strength": "clear lean",
-   "margin": -1.32,
-   "model_margin": -0.54,
+   "margin": -1.33,
+   "model_margin": -0.57,
    "vegas_margin": -1.83,
    "spread": 5.5
   },
