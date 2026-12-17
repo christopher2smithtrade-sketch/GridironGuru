@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "logged_at": "2026-12-17T22:10:24",
+ "logged_at": "2026-12-17T22:33:39",
  "predictions": [
   {
    "name": "Kedon Slovis",
@@ -2946,8 +2946,8 @@
    "position": "RB",
    "team": "NO",
    "opp": "TB",
-   "grade": "C",
-   "composite": 3.61,
+   "grade": "D",
+   "composite": 3.21,
    "proj_yards": 23,
    "td_pct": 12,
    "stat": "Rush Yds",
