@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "logged_at": "2026-12-20T20:07:44",
+ "logged_at": "2026-12-20T21:35:31",
  "predictions": [
   {
    "name": "Kedon Slovis",
@@ -262,15 +262,6 @@
    "td_pct": 2,
    "stat": "Rec Yds",
    "estimated": false
-  },
-  {
-   "name": "Olamide Zaccheaus",
-   "position": "WR",
-   "team": "ATL",
-   "opp": "WSH",
-   "grade": "OUT",
-   "composite": 0,
-   "late": true
   },
   {
    "name": "Jacoby Brissett",
@@ -2583,6 +2574,19 @@
    "estimated": false
   },
   {
+   "name": "Deven Thompkins",
+   "position": "WR",
+   "team": "LV",
+   "opp": "DEN",
+   "grade": "D",
+   "composite": 1.59,
+   "late": true,
+   "proj_yards": 22,
+   "td_pct": 3,
+   "stat": "Rec Yds",
+   "estimated": false
+  },
+  {
    "name": "Malik Willis",
    "position": "QB",
    "team": "MIA",
@@ -4204,15 +4208,6 @@
    "estimated": false
   },
   {
-   "name": "K.J. Osborn",
-   "position": "WR",
-   "team": "TEN",
-   "opp": "IND",
-   "grade": "C",
-   "composite": 3.77,
-   "late": true
-  },
-  {
    "name": "Jayden Daniels",
    "position": "QB",
    "team": "WSH",
@@ -4343,6 +4338,78 @@
    "estimated": false
   },
   {
+   "name": "PIT Defense",
+   "position": "DEF",
+   "team": "PIT",
+   "opp": "BAL",
+   "grade": "B+",
+   "composite": 6.0,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "BAL Defense",
+   "position": "DEF",
+   "team": "BAL",
+   "opp": "PIT",
+   "grade": "B",
+   "composite": 5.3,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "ARI Defense",
+   "position": "DEF",
+   "team": "ARI",
+   "opp": "NYJ",
+   "grade": "B",
+   "composite": 5.0,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "NYJ Defense",
+   "position": "DEF",
+   "team": "NYJ",
+   "opp": "ARI",
+   "grade": "D",
+   "composite": 3.0,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "LV Defense",
+   "position": "DEF",
+   "team": "LV",
+   "opp": "DEN",
+   "grade": "B",
+   "composite": 5.0,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "DEN Defense",
+   "position": "DEF",
+   "team": "DEN",
+   "opp": "LV",
+   "grade": "A+",
+   "composite": 10.0,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "LAR Defense",
+   "position": "DEF",
+   "team": "LAR",
+   "opp": "DAL",
+   "grade": "C",
+   "composite": 3.7,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "DAL Defense",
+   "position": "DEF",
+   "team": "DAL",
+   "opp": "LAR",
+   "grade": "D",
+   "composite": 0.0,
+   "proj_pts_allowed": 22.0
+  },
+  {
    "name": "GB Defense",
    "position": "DEF",
    "team": "GB",
@@ -4394,24 +4461,6 @@
    "opp": "NYG",
    "grade": "B+",
    "composite": 5.7,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "PIT Defense",
-   "position": "DEF",
-   "team": "PIT",
-   "opp": "BAL",
-   "grade": "B+",
-   "composite": 6.0,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "BAL Defense",
-   "position": "DEF",
-   "team": "BAL",
-   "opp": "PIT",
-   "grade": "B",
-   "composite": 5.3,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4484,60 +4533,6 @@
    "opp": "HOU",
    "grade": "A",
    "composite": 6.7,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "ARI Defense",
-   "position": "DEF",
-   "team": "ARI",
-   "opp": "NYJ",
-   "grade": "B",
-   "composite": 5.0,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "NYJ Defense",
-   "position": "DEF",
-   "team": "NYJ",
-   "opp": "ARI",
-   "grade": "D",
-   "composite": 3.0,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "LV Defense",
-   "position": "DEF",
-   "team": "LV",
-   "opp": "DEN",
-   "grade": "B",
-   "composite": 5.0,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "DEN Defense",
-   "position": "DEF",
-   "team": "DEN",
-   "opp": "LV",
-   "grade": "A+",
-   "composite": 10.0,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "LAR Defense",
-   "position": "DEF",
-   "team": "LAR",
-   "opp": "DAL",
-   "grade": "C",
-   "composite": 3.7,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "DAL Defense",
-   "position": "DEF",
-   "team": "DAL",
-   "opp": "LAR",
-   "grade": "D",
-   "composite": 0.0,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4633,6 +4628,50 @@
  ],
  "leans": [
   {
+   "game_id": "401873128",
+   "home": "PIT",
+   "away": "BAL",
+   "favorite": "PIT",
+   "strength": "slight lean",
+   "margin": 0.57,
+   "model_margin": 0.19,
+   "vegas_margin": 0.83,
+   "spread": -2.5
+  },
+  {
+   "game_id": "401873135",
+   "home": "ARI",
+   "away": "NYJ",
+   "favorite": "NYJ",
+   "strength": "clear lean",
+   "margin": -1.07,
+   "model_margin": -0.43,
+   "vegas_margin": -1.5,
+   "spread": 4.5
+  },
+  {
+   "game_id": "401873137",
+   "home": "LV",
+   "away": "DEN",
+   "favorite": "DEN",
+   "strength": "strong lean",
+   "margin": -1.95,
+   "model_margin": -1.62,
+   "vegas_margin": -2.17,
+   "spread": 6.5
+  },
+  {
+   "game_id": "401873136",
+   "home": "LAR",
+   "away": "DAL",
+   "favorite": "LAR",
+   "strength": "clear lean",
+   "margin": 1.25,
+   "model_margin": 1.37,
+   "vegas_margin": 1.17,
+   "spread": -3.5
+  },
+  {
    "game_id": "401873133",
    "home": "GB",
    "away": "MIA",
@@ -4662,17 +4701,6 @@
    "strength": "clear lean",
    "margin": 0.9,
    "model_margin": 1.0,
-   "vegas_margin": 0.83,
-   "spread": -2.5
-  },
-  {
-   "game_id": "401873128",
-   "home": "PIT",
-   "away": "BAL",
-   "favorite": "PIT",
-   "strength": "slight lean",
-   "margin": 0.57,
-   "model_margin": 0.19,
    "vegas_margin": 0.83,
    "spread": -2.5
   },
@@ -4717,39 +4745,6 @@
    "strength": "slight lean",
    "margin": 0.75,
    "model_margin": 0.14,
-   "vegas_margin": 1.17,
-   "spread": -3.5
-  },
-  {
-   "game_id": "401873135",
-   "home": "ARI",
-   "away": "NYJ",
-   "favorite": "NYJ",
-   "strength": "clear lean",
-   "margin": -1.07,
-   "model_margin": -0.43,
-   "vegas_margin": -1.5,
-   "spread": 4.5
-  },
-  {
-   "game_id": "401873137",
-   "home": "LV",
-   "away": "DEN",
-   "favorite": "DEN",
-   "strength": "strong lean",
-   "margin": -1.95,
-   "model_margin": -1.62,
-   "vegas_margin": -2.17,
-   "spread": 6.5
-  },
-  {
-   "game_id": "401873136",
-   "home": "LAR",
-   "away": "DAL",
-   "favorite": "LAR",
-   "strength": "clear lean",
-   "margin": 1.25,
-   "model_margin": 1.37,
    "vegas_margin": 1.17,
    "spread": -3.5
   },
