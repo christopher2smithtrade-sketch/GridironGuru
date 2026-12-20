@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "logged_at": "2026-12-20T21:35:31",
+ "logged_at": "2026-12-20T21:56:44",
  "predictions": [
   {
    "name": "Kedon Slovis",
@@ -1351,12 +1351,12 @@
    "team": "DET",
    "opp": "MIN",
    "grade": "B",
-   "composite": 5.37,
-   "proj_yards": 255,
+   "composite": 5.38,
+   "proj_yards": 256,
    "td_pct": 84,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 251,
+   "proj_pass_yards": 252,
    "proj_rush_yards": 4
   },
   {
@@ -1365,7 +1365,7 @@
    "team": "DET",
    "opp": "MIN",
    "grade": "D",
-   "composite": 1.67
+   "composite": 1.68
   },
   {
    "name": "Jahmyr Gibbs",
@@ -1374,8 +1374,8 @@
    "opp": "MIN",
    "grade": "A+",
    "composite": 7.9,
-   "proj_yards": 84,
-   "td_pct": 62,
+   "proj_yards": 85,
+   "td_pct": 63,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -1401,7 +1401,7 @@
    "team": "DET",
    "opp": "MIN",
    "grade": "D",
-   "composite": 1.45,
+   "composite": 1.46,
    "proj_yards": 9,
    "td_pct": 5,
    "stat": "Rush Yds",
@@ -1421,9 +1421,9 @@
    "team": "DET",
    "opp": "MIN",
    "grade": "B+",
-   "composite": 6.17,
+   "composite": 6.18,
    "proj_yards": 37,
-   "td_pct": 25,
+   "td_pct": 26,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1433,9 +1433,9 @@
    "team": "DET",
    "opp": "MIN",
    "grade": "D",
-   "composite": 2.93,
+   "composite": 2.94,
    "proj_yards": 13,
-   "td_pct": 12,
+   "td_pct": 13,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1446,8 +1446,8 @@
    "opp": "MIN",
    "grade": "A",
    "composite": 7.28,
-   "proj_yards": 64,
-   "td_pct": 43,
+   "proj_yards": 65,
+   "td_pct": 44,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1459,7 +1459,7 @@
    "grade": "B+",
    "composite": 5.87,
    "proj_yards": 52,
-   "td_pct": 29,
+   "td_pct": 30,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1471,7 +1471,7 @@
    "grade": "D",
    "composite": 2.96,
    "proj_yards": 22,
-   "td_pct": 22,
+   "td_pct": 23,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1481,7 +1481,7 @@
    "team": "DET",
    "opp": "MIN",
    "grade": "D",
-   "composite": 1.46,
+   "composite": 1.47,
    "proj_yards": 27,
    "td_pct": 3,
    "stat": "Rec Yds",
@@ -2063,7 +2063,7 @@
    "team": "KC",
    "opp": "NE",
    "grade": "A",
-   "composite": 7.06,
+   "composite": 7.07,
    "proj_yards": 75,
    "td_pct": 44,
    "stat": "Rush Yds",
@@ -2075,7 +2075,7 @@
    "team": "KC",
    "opp": "NE",
    "grade": "B",
-   "composite": 4.55,
+   "composite": 4.56,
    "proj_yards": 27,
    "td_pct": 25,
    "stat": "Rush Yds",
@@ -2087,7 +2087,7 @@
    "team": "KC",
    "opp": "NE",
    "grade": "D",
-   "composite": 3.27,
+   "composite": 3.28,
    "proj_yards": 11,
    "td_pct": 13,
    "stat": "Rush Yds",
@@ -2730,12 +2730,12 @@
    "team": "MIN",
    "opp": "DET",
    "grade": "A",
-   "composite": 7.27,
-   "proj_yards": 259,
+   "composite": 7.29,
+   "proj_yards": 261,
    "td_pct": 78,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 258,
+   "proj_pass_yards": 260,
    "proj_rush_yards": 1
   },
   {
@@ -2744,15 +2744,15 @@
    "team": "MIN",
    "opp": "DET",
    "grade": "B+",
-   "composite": 6.37
+   "composite": 6.39
   },
   {
    "name": "Jordan Mason",
    "position": "RB",
    "team": "MIN",
    "opp": "DET",
-   "grade": "B",
-   "composite": 5.49,
+   "grade": "B+",
+   "composite": 5.51,
    "proj_yards": 45,
    "td_pct": 41,
    "stat": "Rush Yds",
@@ -2764,7 +2764,7 @@
    "team": "MIN",
    "opp": "DET",
    "grade": "B+",
-   "composite": 5.68,
+   "composite": 5.7,
    "proj_yards": 47,
    "td_pct": 35,
    "stat": "Rush Yds",
@@ -2776,7 +2776,7 @@
    "team": "MIN",
    "opp": "DET",
    "grade": "D",
-   "composite": 1.59,
+   "composite": 1.61,
    "proj_yards": 19,
    "td_pct": 6,
    "stat": "Rush Yds",
@@ -2788,9 +2788,9 @@
    "team": "MIN",
    "opp": "DET",
    "grade": "A",
-   "composite": 6.63,
+   "composite": 6.64,
    "proj_yards": 43,
-   "td_pct": 23,
+   "td_pct": 24,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2820,9 +2820,9 @@
    "team": "MIN",
    "opp": "DET",
    "grade": "B+",
-   "composite": 5.82,
+   "composite": 5.83,
    "proj_yards": 41,
-   "td_pct": 27,
+   "td_pct": 28,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -2833,7 +2833,7 @@
    "opp": "DET",
    "grade": "D",
    "composite": 2.73,
-   "proj_yards": 19,
+   "proj_yards": 20,
    "td_pct": 5,
    "stat": "Rec Yds",
    "estimated": false
@@ -2856,9 +2856,9 @@
    "team": "MIN",
    "opp": "DET",
    "grade": "D",
-   "composite": 2.81,
-   "proj_yards": 22,
-   "td_pct": 9,
+   "composite": 2.82,
+   "proj_yards": 23,
+   "td_pct": 10,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -4338,24 +4338,6 @@
    "estimated": false
   },
   {
-   "name": "PIT Defense",
-   "position": "DEF",
-   "team": "PIT",
-   "opp": "BAL",
-   "grade": "B+",
-   "composite": 6.0,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "BAL Defense",
-   "position": "DEF",
-   "team": "BAL",
-   "opp": "PIT",
-   "grade": "B",
-   "composite": 5.3,
-   "proj_pts_allowed": 22.0
-  },
-  {
    "name": "ARI Defense",
    "position": "DEF",
    "team": "ARI",
@@ -4461,6 +4443,24 @@
    "opp": "NYG",
    "grade": "B+",
    "composite": 5.7,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "PIT Defense",
+   "position": "DEF",
+   "team": "PIT",
+   "opp": "BAL",
+   "grade": "B+",
+   "composite": 6.0,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "BAL Defense",
+   "position": "DEF",
+   "team": "BAL",
+   "opp": "PIT",
+   "grade": "B",
+   "composite": 5.3,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4628,17 +4628,6 @@
  ],
  "leans": [
   {
-   "game_id": "401873128",
-   "home": "PIT",
-   "away": "BAL",
-   "favorite": "PIT",
-   "strength": "slight lean",
-   "margin": 0.57,
-   "model_margin": 0.19,
-   "vegas_margin": 0.83,
-   "spread": -2.5
-  },
-  {
    "game_id": "401873135",
    "home": "ARI",
    "away": "NYJ",
@@ -4705,6 +4694,17 @@
    "spread": -2.5
   },
   {
+   "game_id": "401873128",
+   "home": "PIT",
+   "away": "BAL",
+   "favorite": "PIT",
+   "strength": "slight lean",
+   "margin": 0.57,
+   "model_margin": 0.19,
+   "vegas_margin": 0.83,
+   "spread": -2.5
+  },
+  {
    "game_id": "401873134",
    "home": "TB",
    "away": "NO",
@@ -4755,7 +4755,7 @@
    "favorite": "MIN",
    "strength": "slight lean",
    "margin": 0.42,
-   "model_margin": -0.7,
+   "model_margin": -0.69,
    "vegas_margin": 1.17,
    "spread": -3.5
   },
