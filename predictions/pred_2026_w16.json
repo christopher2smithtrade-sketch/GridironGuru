@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "logged_at": "2026-12-25T21:57:00",
+ "logged_at": "2026-12-25T23:28:06",
  "predictions": [
   {
    "name": "Carson Beck",
@@ -39,7 +39,7 @@
    "team": "ARI",
    "opp": "NO",
    "grade": "B+",
-   "composite": 5.73,
+   "composite": 6.13,
    "proj_yards": 59,
    "td_pct": 33,
    "stat": "Rush Yds",
@@ -2145,7 +2145,7 @@
    "team": "LAR",
    "opp": "SEA",
    "grade": "B",
-   "composite": 4.84,
+   "composite": 4.86,
    "proj_yards": 222,
    "td_pct": 85,
    "stat": "Total Yds",
@@ -2159,7 +2159,7 @@
    "team": "LAR",
    "opp": "SEA",
    "grade": "C",
-   "composite": 3.84
+   "composite": 3.86
   },
   {
    "name": "Blake Corum",
@@ -2167,7 +2167,7 @@
    "team": "LAR",
    "opp": "SEA",
    "grade": "B",
-   "composite": 5.4,
+   "composite": 5.41,
    "proj_yards": 56,
    "td_pct": 30,
    "stat": "Rush Yds",
@@ -2215,7 +2215,7 @@
    "team": "LAR",
    "opp": "SEA",
    "grade": "B",
-   "composite": 4.69,
+   "composite": 4.7,
    "proj_yards": 26,
    "td_pct": 19,
    "stat": "Rec Yds",
@@ -3612,12 +3612,12 @@
    "team": "SEA",
    "opp": "LAR",
    "grade": "B",
-   "composite": 4.77,
-   "proj_yards": 214,
+   "composite": 4.76,
+   "proj_yards": 213,
    "td_pct": 78,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 205,
+   "proj_pass_yards": 204,
    "proj_rush_yards": 9
   },
   {
@@ -3626,7 +3626,7 @@
    "team": "SEA",
    "opp": "LAR",
    "grade": "D",
-   "composite": 1.72
+   "composite": 1.71
   },
   {
    "name": "Zach Charbonnet",
@@ -3654,7 +3654,7 @@
    "team": "SEA",
    "opp": "LAR",
    "grade": "C",
-   "composite": 3.67,
+   "composite": 3.66,
    "proj_yards": 11,
    "td_pct": 12,
    "stat": "Rush Yds",
@@ -3678,7 +3678,7 @@
    "team": "SEA",
    "opp": "LAR",
    "grade": "B",
-   "composite": 5.07,
+   "composite": 5.06,
    "proj_yards": 23,
    "td_pct": 28,
    "stat": "Rec Yds",
@@ -3691,7 +3691,7 @@
    "opp": "LAR",
    "grade": "D",
    "composite": 2.15,
-   "proj_yards": 9,
+   "proj_yards": 8,
    "td_pct": 3,
    "stat": "Rec Yds",
    "estimated": false
@@ -3726,7 +3726,7 @@
    "team": "SEA",
    "opp": "LAR",
    "grade": "C",
-   "composite": 4.38,
+   "composite": 4.37,
    "proj_yards": 28,
    "td_pct": 14,
    "stat": "Rec Yds",
@@ -3740,7 +3740,7 @@
    "grade": "D",
    "composite": 3.02,
    "proj_yards": 25,
-   "td_pct": 34,
+   "td_pct": 33,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -4610,10 +4610,10 @@
    "away": "LAR",
    "favorite": "SEA",
    "strength": "clear lean",
-   "margin": 1.11,
-   "model_margin": 0.53,
-   "vegas_margin": 1.5,
-   "spread": -4.5
+   "margin": 0.91,
+   "model_margin": 0.52,
+   "vegas_margin": 1.17,
+   "spread": -3.5
   },
   {
    "game_id": "401873140",
@@ -4676,8 +4676,8 @@
    "away": "ARI",
    "favorite": "NO",
    "strength": "strong lean",
-   "margin": 1.76,
-   "model_margin": 1.14,
+   "margin": 1.74,
+   "model_margin": 1.1,
    "vegas_margin": 2.17,
    "spread": -6.5
   },
