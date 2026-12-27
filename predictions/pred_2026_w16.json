@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "logged_at": "2026-12-27T20:05:34",
+ "logged_at": "2026-12-27T20:42:25",
  "predictions": [
   {
    "name": "Carson Beck",
@@ -2474,12 +2474,12 @@
    "team": "LV",
    "opp": "TEN",
    "grade": "A",
-   "composite": 6.87,
-   "proj_yards": 265,
+   "composite": 6.88,
+   "proj_yards": 266,
    "td_pct": 87,
    "stat": "Total Yds",
    "estimated": true,
-   "proj_pass_yards": 245,
+   "proj_pass_yards": 246,
    "proj_rush_yards": 20
   },
   {
@@ -2488,7 +2488,7 @@
    "team": "LV",
    "opp": "TEN",
    "grade": "B+",
-   "composite": 5.77
+   "composite": 5.78
   },
   {
    "name": "Ashton Jeanty",
@@ -2508,7 +2508,7 @@
    "team": "LV",
    "opp": "TEN",
    "grade": "B",
-   "composite": 5.46,
+   "composite": 5.47,
    "proj_yards": 31,
    "td_pct": 35,
    "stat": "Rush Yds",
@@ -2532,7 +2532,7 @@
    "team": "LV",
    "opp": "TEN",
    "grade": "A+",
-   "composite": 8.63,
+   "composite": 8.64,
    "proj_yards": 69,
    "td_pct": 47,
    "stat": "Rec Yds",
@@ -2552,7 +2552,7 @@
    "team": "LV",
    "opp": "TEN",
    "grade": "D",
-   "composite": 3.11,
+   "composite": 3.12,
    "proj_yards": 17,
    "td_pct": 3,
    "stat": "Rec Yds",
@@ -2564,7 +2564,7 @@
    "team": "LV",
    "opp": "TEN",
    "grade": "B+",
-   "composite": 6.34,
+   "composite": 6.35,
    "proj_yards": 52,
    "td_pct": 30,
    "stat": "Rec Yds",
@@ -2588,8 +2588,8 @@
    "team": "LV",
    "opp": "TEN",
    "grade": "C",
-   "composite": 4.39,
-   "proj_yards": 32,
+   "composite": 4.4,
+   "proj_yards": 33,
    "td_pct": 8,
    "stat": "Rec Yds",
    "estimated": false
@@ -4130,12 +4130,12 @@
    "team": "TEN",
    "opp": "LV",
    "grade": "A",
-   "composite": 6.95,
-   "proj_yards": 253,
-   "td_pct": 76,
+   "composite": 6.98,
+   "proj_yards": 256,
+   "td_pct": 77,
    "stat": "Total Yds",
    "estimated": false,
-   "proj_pass_yards": 234,
+   "proj_pass_yards": 237,
    "proj_rush_yards": 19
   },
   {
@@ -4144,7 +4144,7 @@
    "team": "TEN",
    "opp": "LV",
    "grade": "B",
-   "composite": 5.05
+   "composite": 5.08
   },
   {
    "name": "Tony Pollard",
@@ -4152,9 +4152,9 @@
    "team": "TEN",
    "opp": "LV",
    "grade": "A+",
-   "composite": 7.59,
-   "proj_yards": 73,
-   "td_pct": 45,
+   "composite": 7.61,
+   "proj_yards": 74,
+   "td_pct": 46,
    "stat": "Rush Yds",
    "estimated": false
   },
@@ -4164,9 +4164,9 @@
    "team": "TEN",
    "opp": "LV",
    "grade": "C",
-   "composite": 3.92,
+   "composite": 3.93,
    "proj_yards": 31,
-   "td_pct": 13,
+   "td_pct": 14,
    "stat": "Rush Yds",
    "estimated": true
   },
@@ -4176,7 +4176,7 @@
    "team": "TEN",
    "opp": "LV",
    "grade": "D",
-   "composite": 2.09,
+   "composite": 2.1,
    "proj_yards": 10,
    "td_pct": 6,
    "stat": "Rush Yds",
@@ -4188,7 +4188,7 @@
    "team": "TEN",
    "opp": "LV",
    "grade": "B",
-   "composite": 4.94,
+   "composite": 4.95,
    "proj_yards": 27,
    "td_pct": 16,
    "stat": "Rec Yds",
@@ -4200,7 +4200,7 @@
    "team": "TEN",
    "opp": "LV",
    "grade": "C",
-   "composite": 3.62,
+   "composite": 3.63,
    "proj_yards": 14,
    "td_pct": 12,
    "stat": "Rec Yds",
@@ -4220,9 +4220,9 @@
    "team": "TEN",
    "opp": "LV",
    "grade": "B",
-   "composite": 5.41,
+   "composite": 5.42,
    "proj_yards": 38,
-   "td_pct": 23,
+   "td_pct": 24,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -4232,7 +4232,7 @@
    "team": "TEN",
    "opp": "LV",
    "grade": "C",
-   "composite": 3.77,
+   "composite": 3.78,
    "proj_yards": 45,
    "td_pct": 6,
    "stat": "Rec Yds",
@@ -4244,7 +4244,7 @@
    "team": "TEN",
    "opp": "LV",
    "grade": "C",
-   "composite": 4.21,
+   "composite": 4.22,
    "proj_yards": 35,
    "td_pct": 5,
    "stat": "Rec Yds",
@@ -4256,7 +4256,7 @@
    "team": "TEN",
    "opp": "LV",
    "grade": "C",
-   "composite": 4.09
+   "composite": 4.1
   },
   {
    "name": "Jayden Daniels",
@@ -4757,11 +4757,11 @@
    "home": "LV",
    "away": "TEN",
    "favorite": "LV",
-   "strength": "clear lean",
-   "margin": 0.85,
-   "model_margin": 0.63,
-   "vegas_margin": 1.0,
-   "spread": -3.0
+   "strength": "slight lean",
+   "margin": 0.75,
+   "model_margin": 0.62,
+   "vegas_margin": 0.83,
+   "spread": -2.5
   },
   {
    "game_id": "401873153",
