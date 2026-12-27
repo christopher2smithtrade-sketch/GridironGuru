@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "logged_at": "2026-12-27T20:42:25",
+ "logged_at": "2026-12-27T22:15:27",
  "predictions": [
   {
    "name": "Carson Beck",
@@ -1417,7 +1417,7 @@
    "team": "DET",
    "opp": "NYG",
    "grade": "A+",
-   "composite": 8.74,
+   "composite": 8.72,
    "proj_yards": 104,
    "td_pct": 73,
    "stat": "Rush Yds",
@@ -1429,7 +1429,7 @@
    "team": "DET",
    "opp": "NYG",
    "grade": "D",
-   "composite": 3.2,
+   "composite": 3.18,
    "proj_yards": 27,
    "td_pct": 7,
    "stat": "Rush Yds",
@@ -1441,7 +1441,7 @@
    "team": "DET",
    "opp": "NYG",
    "grade": "B",
-   "composite": 5.27,
+   "composite": 5.25,
    "proj_yards": 47,
    "td_pct": 29,
    "stat": "Rush Yds",
@@ -1453,7 +1453,7 @@
    "team": "DET",
    "opp": "NYG",
    "grade": "A",
-   "composite": 6.71,
+   "composite": 6.72,
    "proj_yards": 41,
    "td_pct": 33,
    "stat": "Rec Yds",
@@ -1465,7 +1465,7 @@
    "team": "DET",
    "opp": "NYG",
    "grade": "D",
-   "composite": 3.46,
+   "composite": 3.47,
    "proj_yards": 15,
    "td_pct": 16,
    "stat": "Rec Yds",
@@ -1477,8 +1477,8 @@
    "team": "DET",
    "opp": "NYG",
    "grade": "A",
-   "composite": 7.41,
-   "proj_yards": 73,
+   "composite": 7.44,
+   "proj_yards": 74,
    "td_pct": 52,
    "stat": "Rec Yds",
    "estimated": false
@@ -1489,8 +1489,8 @@
    "team": "DET",
    "opp": "NYG",
    "grade": "A",
-   "composite": 6.55,
-   "proj_yards": 61,
+   "composite": 6.58,
+   "proj_yards": 62,
    "td_pct": 38,
    "stat": "Rec Yds",
    "estimated": false
@@ -1501,7 +1501,7 @@
    "team": "DET",
    "opp": "NYG",
    "grade": "C",
-   "composite": 3.52,
+   "composite": 3.55,
    "proj_yards": 26,
    "td_pct": 29,
    "stat": "Rec Yds",
@@ -1513,7 +1513,7 @@
    "team": "DET",
    "opp": "NYG",
    "grade": "D",
-   "composite": 2.03,
+   "composite": 2.06,
    "proj_yards": 32,
    "td_pct": 3,
    "stat": "Rec Yds",
@@ -3183,7 +3183,7 @@
    "team": "NYG",
    "opp": "DET",
    "grade": "B+",
-   "composite": 6.07,
+   "composite": 6.05,
    "proj_yards": 53,
    "td_pct": 55,
    "stat": "Rush Yds",
@@ -3195,7 +3195,7 @@
    "team": "NYG",
    "opp": "DET",
    "grade": "C",
-   "composite": 3.67,
+   "composite": 3.65,
    "proj_yards": 25,
    "td_pct": 23,
    "stat": "Rush Yds",
@@ -3207,7 +3207,7 @@
    "team": "NYG",
    "opp": "DET",
    "grade": "D",
-   "composite": 3.24,
+   "composite": 3.22,
    "proj_yards": 22,
    "td_pct": 25,
    "stat": "Rush Yds",
@@ -3243,8 +3243,8 @@
    "team": "NYG",
    "opp": "DET",
    "grade": "A",
-   "composite": 7.2,
-   "proj_yards": 58,
+   "composite": 7.21,
+   "proj_yards": 59,
    "td_pct": 37,
    "stat": "Rec Yds",
    "estimated": false
@@ -3255,8 +3255,8 @@
    "team": "NYG",
    "opp": "DET",
    "grade": "B",
-   "composite": 5.22,
-   "proj_yards": 40,
+   "composite": 5.23,
+   "proj_yards": 41,
    "td_pct": 18,
    "stat": "Rec Yds",
    "estimated": true
@@ -3275,7 +3275,7 @@
    "team": "NYG",
    "opp": "DET",
    "grade": "D",
-   "composite": 2.5,
+   "composite": 2.51,
    "proj_yards": 19,
    "td_pct": 3,
    "stat": "Rec Yds",
@@ -3287,7 +3287,7 @@
    "team": "NYG",
    "opp": "DET",
    "grade": "D",
-   "composite": 1.9,
+   "composite": 1.91,
    "proj_yards": 25,
    "td_pct": 3,
    "stat": "Rec Yds",
@@ -4397,6 +4397,42 @@
    "estimated": false
   },
   {
+   "name": "LV Defense",
+   "position": "DEF",
+   "team": "LV",
+   "opp": "TEN",
+   "grade": "A+",
+   "composite": 7.7,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "TEN Defense",
+   "position": "DEF",
+   "team": "TEN",
+   "opp": "LV",
+   "grade": "A",
+   "composite": 6.8,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "KC Defense",
+   "position": "DEF",
+   "team": "KC",
+   "opp": "SF",
+   "grade": "D",
+   "composite": 3.0,
+   "proj_pts_allowed": 22.0
+  },
+  {
+   "name": "SF Defense",
+   "position": "DEF",
+   "team": "SF",
+   "opp": "KC",
+   "grade": "C",
+   "composite": 3.9,
+   "proj_pts_allowed": 22.0
+  },
+  {
    "name": "ATL Defense",
    "position": "DEF",
    "team": "ATL",
@@ -4502,42 +4538,6 @@
    "opp": "BAL",
    "grade": "B+",
    "composite": 5.5,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "LV Defense",
-   "position": "DEF",
-   "team": "LV",
-   "opp": "TEN",
-   "grade": "A+",
-   "composite": 7.7,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "TEN Defense",
-   "position": "DEF",
-   "team": "TEN",
-   "opp": "LV",
-   "grade": "A",
-   "composite": 6.8,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "KC Defense",
-   "position": "DEF",
-   "team": "KC",
-   "opp": "SF",
-   "grade": "D",
-   "composite": 3.0,
-   "proj_pts_allowed": 22.0
-  },
-  {
-   "name": "SF Defense",
-   "position": "DEF",
-   "team": "SF",
-   "opp": "KC",
-   "grade": "C",
-   "composite": 3.9,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4687,6 +4687,28 @@
  ],
  "leans": [
   {
+   "game_id": "401873152",
+   "home": "LV",
+   "away": "TEN",
+   "favorite": "LV",
+   "strength": "slight lean",
+   "margin": 0.75,
+   "model_margin": 0.62,
+   "vegas_margin": 0.83,
+   "spread": -2.5
+  },
+  {
+   "game_id": "401873153",
+   "home": "KC",
+   "away": "SF",
+   "favorite": "SF",
+   "strength": "slight lean",
+   "margin": -0.32,
+   "model_margin": 0.44,
+   "vegas_margin": -0.83,
+   "spread": 2.5
+  },
+  {
    "game_id": "401873146",
    "home": "ATL",
    "away": "TB",
@@ -4751,28 +4773,6 @@
    "model_margin": 0.79,
    "vegas_margin": 1.0,
    "spread": -3.0
-  },
-  {
-   "game_id": "401873152",
-   "home": "LV",
-   "away": "TEN",
-   "favorite": "LV",
-   "strength": "slight lean",
-   "margin": 0.75,
-   "model_margin": 0.62,
-   "vegas_margin": 0.83,
-   "spread": -2.5
-  },
-  {
-   "game_id": "401873153",
-   "home": "KC",
-   "away": "SF",
-   "favorite": "SF",
-   "strength": "slight lean",
-   "margin": -0.32,
-   "model_margin": 0.44,
-   "vegas_margin": -0.83,
-   "spread": 2.5
   },
   {
    "game_id": "401873154",
@@ -4858,7 +4858,7 @@
    "favorite": "DET",
    "strength": "strong lean",
    "margin": 1.83,
-   "model_margin": 1.57,
+   "model_margin": 1.58,
    "vegas_margin": 2.0,
    "spread": -6.0
   }
