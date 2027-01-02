@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 17,
- "logged_at": "2027-01-01T22:44:18",
+ "logged_at": "2027-01-02T00:47:46",
  "predictions": [
   {
    "name": "Carson Beck",
@@ -22,8 +22,16 @@
    "position": "QB",
    "team": "ARI",
    "opp": "LV",
+   "grade": "OUT",
+   "composite": 0
+  },
+  {
+   "name": "Josh Johnson",
+   "position": "QB",
+   "team": "ARI",
+   "opp": "LV",
    "grade": "B",
-   "composite": 4.56
+   "composite": 4.76
   },
   {
    "name": "Jeremiyah Love",
@@ -399,7 +407,7 @@
    "team": "BUF",
    "opp": "MIA",
    "grade": "A",
-   "composite": 7.15,
+   "composite": 7.13,
    "proj_yards": 305,
    "td_pct": 93,
    "stat": "Total Yds",
@@ -413,7 +421,7 @@
    "team": "BUF",
    "opp": "MIA",
    "grade": "C",
-   "composite": 3.75
+   "composite": 3.73
   },
   {
    "name": "James Cook III",
@@ -421,7 +429,7 @@
    "team": "BUF",
    "opp": "MIA",
    "grade": "A+",
-   "composite": 8.17,
+   "composite": 8.16,
    "proj_yards": 94,
    "td_pct": 66,
    "stat": "Rush Yds",
@@ -509,7 +517,7 @@
    "team": "BUF",
    "opp": "MIA",
    "grade": "B",
-   "composite": 4.89,
+   "composite": 4.88,
    "proj_yards": 34,
    "td_pct": 29,
    "stat": "Rec Yds",
@@ -533,7 +541,7 @@
    "team": "BUF",
    "opp": "MIA",
    "grade": "C",
-   "composite": 3.99
+   "composite": 3.98
   },
   {
    "name": "Bryce Young",
@@ -610,10 +618,18 @@
    "position": "TE",
    "team": "CAR",
    "opp": "SEA",
-   "grade": "C",
-   "composite": 4.15,
-   "proj_yards": 30,
-   "td_pct": 37,
+   "grade": "OUT",
+   "composite": 0
+  },
+  {
+   "name": "Mitchell Evans",
+   "position": "TE",
+   "team": "CAR",
+   "opp": "SEA",
+   "grade": "D",
+   "composite": 3.24,
+   "proj_yards": 18,
+   "td_pct": 10,
    "stat": "Rec Yds",
    "estimated": false
   },
@@ -1106,8 +1122,8 @@
    "position": "RB",
    "team": "DAL",
    "opp": "NYG",
-   "grade": "D",
-   "composite": 3.13,
+   "grade": "C",
+   "composite": 3.53,
    "proj_yards": 29,
    "td_pct": 10,
    "stat": "Rush Yds",
@@ -1482,8 +1498,8 @@
    "position": "QB",
    "team": "GB",
    "opp": "HOU",
-   "grade": "B+",
-   "composite": 5.69,
+   "grade": "B",
+   "composite": 5.19,
    "proj_yards": 256,
    "td_pct": 81,
    "stat": "Total Yds",
@@ -1497,7 +1513,7 @@
    "team": "GB",
    "opp": "HOU",
    "grade": "D",
-   "composite": 2.78
+   "composite": 2.28
   },
   {
    "name": "Josh Jacobs",
@@ -1540,8 +1556,8 @@
    "position": "TE",
    "team": "GB",
    "opp": "HOU",
-   "grade": "C",
-   "composite": 3.69,
+   "grade": "D",
+   "composite": 3.19,
    "proj_yards": 18,
    "td_pct": 15,
    "stat": "Rec Yds",
@@ -1553,7 +1569,7 @@
    "team": "GB",
    "opp": "HOU",
    "grade": "D",
-   "composite": 3.38,
+   "composite": 2.88,
    "proj_yards": 13,
    "td_pct": 7,
    "stat": "Rec Yds",
@@ -1564,8 +1580,8 @@
    "position": "WR",
    "team": "GB",
    "opp": "HOU",
-   "grade": "A",
-   "composite": 6.62,
+   "grade": "B+",
+   "composite": 6.12,
    "proj_yards": 63,
    "td_pct": 40,
    "stat": "Rec Yds",
@@ -1577,7 +1593,7 @@
    "team": "GB",
    "opp": "HOU",
    "grade": "B+",
-   "composite": 6.32,
+   "composite": 5.82,
    "proj_yards": 60,
    "td_pct": 13,
    "stat": "Rec Yds",
@@ -1589,7 +1605,7 @@
    "team": "GB",
    "opp": "HOU",
    "grade": "D",
-   "composite": 3.17,
+   "composite": 2.67,
    "proj_yards": 31,
    "td_pct": 10,
    "stat": "Rec Yds",
@@ -1601,7 +1617,7 @@
    "team": "GB",
    "opp": "HOU",
    "grade": "D",
-   "composite": 1.98,
+   "composite": 1.48,
    "proj_yards": 13,
    "td_pct": 7,
    "stat": "Rec Yds",
@@ -1613,7 +1629,7 @@
    "team": "HOU",
    "opp": "GB",
    "grade": "B",
-   "composite": 5.31,
+   "composite": 4.81,
    "proj_yards": 241,
    "td_pct": 74,
    "stat": "Total Yds",
@@ -1627,7 +1643,7 @@
    "team": "HOU",
    "opp": "GB",
    "grade": "D",
-   "composite": 3.41
+   "composite": 2.91
   },
   {
    "name": "Woody Marks",
@@ -1671,7 +1687,7 @@
    "team": "HOU",
    "opp": "GB",
    "grade": "B",
-   "composite": 5.29,
+   "composite": 4.79,
    "proj_yards": 30,
    "td_pct": 16,
    "stat": "Rec Yds",
@@ -1683,7 +1699,7 @@
    "team": "HOU",
    "opp": "GB",
    "grade": "D",
-   "composite": 3.19,
+   "composite": 2.69,
    "proj_yards": 13,
    "td_pct": 6,
    "stat": "Rec Yds",
@@ -1695,7 +1711,7 @@
    "team": "HOU",
    "opp": "GB",
    "grade": "B+",
-   "composite": 6.27,
+   "composite": 5.77,
    "proj_yards": 52,
    "td_pct": 30,
    "stat": "Rec Yds",
@@ -1706,8 +1722,8 @@
    "position": "WR",
    "team": "HOU",
    "opp": "GB",
-   "grade": "B",
-   "composite": 4.68,
+   "grade": "C",
+   "composite": 4.18,
    "proj_yards": 36,
    "td_pct": 22,
    "stat": "Rec Yds",
@@ -1718,8 +1734,8 @@
    "position": "WR",
    "team": "HOU",
    "opp": "GB",
-   "grade": "B",
-   "composite": 4.66,
+   "grade": "C",
+   "composite": 4.16,
    "proj_yards": 32,
    "td_pct": 16,
    "stat": "Rec Yds",
@@ -1731,7 +1747,7 @@
    "team": "HOU",
    "opp": "GB",
    "grade": "C",
-   "composite": 4.06,
+   "composite": 3.56,
    "proj_yards": 14,
    "td_pct": 12,
    "stat": "Rec Yds",
@@ -2539,7 +2555,7 @@
    "team": "MIA",
    "opp": "BUF",
    "grade": "B",
-   "composite": 4.88,
+   "composite": 4.89,
    "proj_yards": 213,
    "td_pct": 74,
    "stat": "Total Yds",
@@ -2553,7 +2569,7 @@
    "team": "MIA",
    "opp": "BUF",
    "grade": "C",
-   "composite": 4.48
+   "composite": 4.49
   },
   {
    "name": "Ollie Gordon II",
@@ -2561,7 +2577,7 @@
    "team": "MIA",
    "opp": "BUF",
    "grade": "B+",
-   "composite": 5.64,
+   "composite": 5.65,
    "proj_yards": 46,
    "td_pct": 28,
    "stat": "Rush Yds",
@@ -2597,7 +2613,7 @@
    "team": "MIA",
    "opp": "BUF",
    "grade": "B",
-   "composite": 4.74,
+   "composite": 4.75,
    "proj_yards": 26,
    "td_pct": 12,
    "stat": "Rec Yds",
@@ -3625,7 +3641,7 @@
    "team": "SEA",
    "opp": "CAR",
    "grade": "D",
-   "composite": 3.36
+   "composite": 2.96
   },
   {
    "name": "Zach Charbonnet",
@@ -4550,8 +4566,8 @@
    "position": "DEF",
    "team": "GB",
    "opp": "HOU",
-   "grade": "B+",
-   "composite": 6.1,
+   "grade": "A",
+   "composite": 7.2,
    "proj_pts_allowed": 22.0
   },
   {
@@ -4559,8 +4575,8 @@
    "position": "DEF",
    "team": "HOU",
    "opp": "GB",
-   "grade": "B+",
-   "composite": 6.1,
+   "grade": "A",
+   "composite": 7.2,
    "proj_pts_allowed": 22.0
   }
  ],
@@ -4648,10 +4664,10 @@
    "away": "BUF",
    "favorite": "BUF",
    "strength": "strong lean",
-   "margin": -4.15,
-   "model_margin": -2.12,
-   "vegas_margin": -5.5,
-   "spread": 16.5
+   "margin": -3.94,
+   "model_margin": -2.1,
+   "vegas_margin": -5.17,
+   "spread": 15.5
   },
   {
    "game_id": "401873163",
@@ -4681,8 +4697,8 @@
    "away": "SEA",
    "favorite": "SEA",
    "strength": "clear lean",
-   "margin": -1.27,
-   "model_margin": -1.42,
+   "margin": -1.28,
+   "model_margin": -1.45,
    "vegas_margin": -1.17,
    "spread": 3.5
   },
